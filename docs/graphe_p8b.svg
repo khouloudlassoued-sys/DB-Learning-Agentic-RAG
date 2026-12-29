@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 640" width="100%" style="max-width:980px" font-family="Arial, sans-serif" font-size="14">
+<defs><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444"/></marker></defs>
+<rect width="980" height="640" fill="#fff"/>
+<rect x="20" y="20" width="940" height="200" rx="10" fill="#fafafa" stroke="#999"/>
+<text x="36" y="44" font-weight="bold" fill="#1c1c1c">Superviseur : graphe de P5, inchangé</text>
+<g fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#g)">
+<path d="M86 110H118"/><path d="M230 110H298"/><path d="M430 110H548"/><path d="M680 110H748"/><path d="M880 110H908"/>
+<path d="M614 140V190H400V142"/>
+<path d="M335 140V292H164V322"/><path d="M345 140V322"/><path d="M355 140V300H824V322"/>
+</g>
+<g fill="#e8eef7" stroke="#2f5d8c" stroke-width="1.5"><rect x="120" y="80" width="110" height="60" rx="8"/><rect x="750" y="80" width="130" height="60" rx="8"/></g>
+<g fill="#fdf0dd" stroke="#b36b00" stroke-width="1.5"><rect x="300" y="80" width="130" height="60" rx="8"/><rect x="550" y="80" width="130" height="60" rx="8"/></g>
+<g fill="#fff" stroke="#444" stroke-width="1.5"><circle cx="60" cy="110" r="26"/><circle cx="934" cy="110" r="24"/></g>
+<g text-anchor="middle" fill="#1c1c1c"><text x="60" y="114" font-size="12">START</text><text x="934" y="114" font-size="12">END</text>
+<g font-weight="bold"><text x="175" y="106">entree</text><text x="365" y="106">agent</text><text x="615" y="106">verifier</text><text x="815" y="106">finaliser</text></g>
+<g font-size="12"><text x="175" y="125">garde-fou</text><text x="365" y="125">délègue ou rédige</text><text x="615" y="125">Reflection</text><text x="815" y="125">réponse, mémoire</text>
+<text x="489" y="102">réponse</text><text x="715" y="102">publier</text><text x="490" y="184">corriger, une fois</text></g></g>
+<text x="372" y="256" font-size="12" fill="#1c1c1c">nœud « outils » : une mission à la fois, vers l'agent choisi par le superviseur</text>
+<g fill="#fafafa" stroke="#999"><rect x="20" y="324" width="290" height="190" rx="10"/><rect x="345" y="324" width="290" height="190" rx="10"/><rect x="670" y="324" width="290" height="190" rx="10"/></g>
+<g font-weight="bold" fill="#1c1c1c"><text x="36" y="348">Agent Documents</text><text x="361" y="348">Agent SQL</text><text x="686" y="348">Agent Web</text></g>
+<g fill="#fdf0dd" stroke="#b36b00" stroke-width="1.5"><rect x="36" y="364" width="258" height="38" rx="8"/><rect x="361" y="364" width="258" height="38" rx="8"/><rect x="686" y="364" width="258" height="38" rx="8"/></g>
+<g fill="#e8eef7" stroke="#2f5d8c" stroke-width="1.5"><rect x="36" y="446" width="122" height="50" rx="8"/><rect x="172" y="446" width="122" height="50" rx="8"/><rect x="361" y="446" width="122" height="50" rx="8"/><rect x="497" y="446" width="122" height="50" rx="8"/><rect x="686" y="446" width="122" height="50" rx="8"/><rect x="822" y="446" width="122" height="50" rx="8"/></g>
+<g fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#g)">
+<path d="M84 402V444"/><path d="M110 446V404"/><path d="M233 402V444"/><path d="M409 402V444"/><path d="M435 446V404"/><path d="M558 402V444"/><path d="M734 402V444"/><path d="M760 446V404"/><path d="M883 402V444"/>
+<path d="M233 496V560"/><path d="M558 496V560"/><path d="M883 496V560"/></g>
+<g text-anchor="middle" fill="#1c1c1c" font-size="12">
+<text x="165" y="387">decider : chercher, reformuler, trier</text><text x="490" y="387">decider : écrire le SQL, corriger</text><text x="815" y="387">decider : chercher, juger la version</text>
+<g font-weight="bold"><text x="97" y="467">rechercher</text><text x="233" y="467">conclure</text><text x="422" y="467">rechercher</text><text x="558" y="467">conclure</text><text x="747" y="467">rechercher</text><text x="883" y="467">conclure</text></g>
+<text x="97" y="485">search_documents</text><text x="422" y="485">query_sql</text><text x="747" y="485">search_web</text><text x="233" y="485">preuves triées</text><text x="558" y="485">résultat contrôlé</text><text x="883" y="485">preuves triées</text></g>
+<rect x="20" y="562" width="940" height="34" rx="8" fill="#eef5ec" stroke="#4d7d43"/>
+<text x="490" y="584" text-anchor="middle" fill="#1c1c1c">Retour au superviseur : statut, preuves brutes avec leurs identifiants, note de l'agent</text>
+<g font-size="12" fill="#1c1c1c"><rect x="20" y="612" width="14" height="14" fill="#fdf0dd" stroke="#b36b00"/><text x="41" y="624">appel au LLM</text><rect x="140" y="612" width="14" height="14" fill="#e8eef7" stroke="#2f5d8c"/><text x="161" y="624">Python seulement</text>
+<text x="300" y="624">Budget par question : superviseur 8 appels, spécialistes 8 en commun (3 par mission) ; 40 000 tokens au total</text></g>
+</svg>

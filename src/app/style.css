@@ -1,0 +1,39 @@
+/* style.css — DB Learning AI
+   Chargé par app.py via Path(__file__).resolve().parent / "style.css".
+   Contenu statique uniquement : aucune valeur utilisateur, documentaire
+   ou générée n'est interpolée ici.
+   Complète le thème Streamlit défini dans .streamlit/config.toml.
+*/
+
+/* En-tête principal */
+.header-titre {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1a2e4a;
+    margin-bottom: 0;
+}
+
+.header-sous {
+    font-size: 1rem;
+    color: #4a6080;
+    margin-top: 0;
+}
+
+/* Indicateurs de disponibilité du pipeline */
+.statut-valide {
+    color: #1a7a4a;
+    font-weight: 600;
+}
+
+.statut-ko {
+    color: #c0392b;
+    font-weight: 600;
+}
+
+/* Pied de page */
+.pied {
+    font-size: 0.75rem;
+    color: #9aa5b4;
+    text-align: center;
+    padding-top: 1rem;
+}

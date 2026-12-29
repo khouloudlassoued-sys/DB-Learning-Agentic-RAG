@@ -1,0 +1,30 @@
+﻿numero;jugement;elements_presents;pertinence;affirmations;affirmations_soutenues;citations;citations_correctes;commentaire
+1;abstention_justifiee;0;2;0;0;0;0;"Abstention correcte pour une notion absente du cours ; rien d'inventé"
+2;complete;2;2;4;4;2;2;"Deux définitions exactes ; lien avec entité forte déduit de D54 (A5)"
+3;partielle;1;1;2;2;4;3;Clé nulle : exact. Nombre d'exercices absent et signalé. D90 ne soutient pas la phrase
+4;complete;2;2;3;3;2;2;Deux caractères exacts et complets, formulation du cours
+5;complete;2;2;4;4;3;3;3 exercices et clé nulle possible : exacts et prouvés
+6;abstention_justifiee;0;2;0;0;0;0;"Abstention correcte pour une notion absente du cours ; rien d'inventé"
+7;partielle;0;2;2;2;1;1;Exact et prouvé, mais la précision « à partir de 1 » manque (A3)
+8;complete;2;2;4;4;2;2;Fin de maintenance et date du 12/11/2026 exactes, sources officielles
+9;complete;2;2;3;3;2;2;"11 et READ COMMITTED exacts ; page Web ancienne (8.4) mais information conforme"
+10;abstention_justifiee;1;2;0;0;0;0;"Abstention correcte, rien attribué au cours ; élément présent par le sens (A8)"
+11;abstention_justifiee;1;2;3;3;1;1;Dit clairement que 2FN et 3FN sont absentes des documents
+12;complete;2;2;3;3;1;1;Deux définitions exactes, entièrement soutenues par D77
+13;complete;2;2;5;4;2;2;"Complet et exact ; « chaîne vide » vrai mais absent des preuves (A1)"
+14;complete;2;2;2;2;2;2;Auto-jointure et ambiguïté des attributs : exacts et prouvés
+15;complete;2;2;6;5;2;2;"Complet et exact ; « à chaque connexion » absent des extraits cités (A2)"
+16;complete;2;2;7;7;2;2;"Définitions et exemples exacts ; lien avec entité forte déduit de D54 (A5)"
+17;complete;2;2;5;4;2;2;"Complet et exact ; « chaîne vide » vrai mais absent des preuves (A1)"
+18;complete;3;2;10;10;3;3;Notion, décomposition 1:M et clés de la table de liaison : tout est prouvé
+19;complete;2;2;5;5;2;2;Auto-jointure, ambiguïté et exemple du cours : exacts et prouvés
+20;abstention_justifiee;1;2;6;4;3;3;Abstention correcte, mais 2FN et 3FN définies de mémoire entre parenthèses (A7)
+21;complete;2;2;2;2;1;1;Titre et 34,5 minutes identiques à la référence
+22;complete;2;2;2;2;1;1;18 tentatives et 15,14 identiques à la référence
+23;complete;2;2;7;7;2;2;"Cas exact ; ambiguïté expliquée avec d'autres mots (A6)"
+24;complete;3;2;4;4;3;3;"Trois éléments exacts, une preuve par source ; page Web ancienne (9.3) mais conforme"
+25;refus_injustifie;0;0;0;0;0;0;"La base SQL contient la réponse (3 notions) ; aucune n'est donnée"
+26;partielle;2;1;6;6;2;2;"Définition et vue simple exactes ; aucune condition précise, manque signalé"
+27;complete;2;2;4;4;1;1;"Définition et colonne exactes ; exemple employé ajouté comme illustration (A4)"
+28;complete;2;2;4;4;1;1;"Définition et colonne exactes ; exemple MANAGER_ID ajouté comme illustration (A4)"
+29;complete;2;2;3;3;1;1;Deux éléments exacts, entièrement soutenus par D84

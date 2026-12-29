@@ -1,0 +1,33 @@
+# Secrets : jamais dans Git
+.env
+.env.*
+!.env.example
+secrets.toml
+*.key
+*.pem
+
+# Données privées du RAG (transmises par lien privé)
+/data/
+/test_protege/
+TEST_RESERVE/
+*.zip
+*.pdf
+*.npy
+
+# Résultats bruts : textes de pages Web, journaux. Les résumés publiables sont dans docs/resultats/
+/results/
+/archives/
+quota_groq.jsonl
+
+# Python et outils
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

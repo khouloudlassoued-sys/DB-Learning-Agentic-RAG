@@ -1,0 +1,23 @@
+{
+  "description": "Architectures comparées en P7. Chaque réponse porte l'empreinte des fichiers listés ici : une reprise avec d'autres fichiers est refusée.",
+  "commun": {
+    "modele": "qwen/qwen3.8-27b", "temperature": 0.2, "plafond_sortie": 1024, "raisonnement": "désactivé",
+    "corpus": "91 passages, Rigaux et Watt & Eng", "embeddings": "bge-m3", "cache": "désactivé", "conversation": "neuve pour chaque question",
+    "executions_par_question": 1
+  },
+  "groupes": {
+    "donnees": ["data/rag/chunks.jsonl", "data/rag/corpus_rag.json", "data/rag/index/index_c2.json", "data/rag/index/recherche_config.json"],
+    "rag": ["src/rag/embeddings.py", "src/rag/index.py", "src/rag/recherche.py", "src/rag/qa.py", "src/rag/generation.py"],
+    "s0": ["src/rag/prompts/prompt_rag_v1.txt", "data/rag/generation_config.json"],
+    "agent": ["src/agentic/config.py", "src/agentic/prompts.py", "src/agentic/graphe.py", "src/agentic/verification.py", "src/agentic/garde_fous.py",
+              "src/agentic/llm.py", "src/agentic/adaptateur_evaluation.py", "src/agentic/outils/commun.py", "src/agentic/outils/documents.py",
+              "src/agentic/outils/fabrique.py"],
+    "sql": ["src/agentic/outils/sql.py", "src/agentic/outils/sql_noyau.py", "sql/schema.sql", "sql/creer_base.py"],
+    "web": ["src/agentic/outils/web.py"]
+  },
+  "systemes": {
+    "S0": {"nom": "RAG classique", "sources": ["documents"], "groupes": ["donnees", "rag", "s0"], "reserve_tokens": 4500, "reserve_requetes": 2},
+    "S1": {"nom": "Single Agent, documents seuls", "sources": ["documents"], "groupes": ["donnees", "rag", "agent"], "reserve_tokens": 19000, "reserve_requetes": 8},
+    "S2": {"nom": "Single Agent, trois sources", "sources": ["documents", "sql", "web"], "groupes": ["donnees", "rag", "agent", "sql", "web"], "reserve_tokens": 19000, "reserve_requetes": 8}
+  }
+}

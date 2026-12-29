@@ -1,0 +1,19 @@
+{
+  "version": "v1",
+  "jeux_geles": {
+    "test": {
+      "date": "2026-12-24T16:54:26",
+      "relu_par": "khouloud Lassoued"
+    }
+  },
+  "sha256": {
+    "evaluation/jeux/dev_v1.json": "1a6a3a418bee654c2c27f234bd862a589606787be68cd9316d3bab24af252889",
+    "evaluation/jeux/test_v1.json": "612ce69b2103275571130d7e305ac8cbe2528209850e9cdc26f8faf5b98d153f",
+    "data/rag/chunks.jsonl": "d3a1c24702f7c62b3f0962866e2286358b4482553c1a8d0963423d95706434c1",
+    "data/rag/v2/questions_pilotes_v2.json": "33793ed30405436f90b6f9d00afbbed128daf98e5f97c7696e77d4b4dd8c3b63",
+    "data/rag/v2/questions_nb07_v1.json": "2f27e2e3d61701c54d5b4bab01b2407d12f9bc8def7c8f4d0f2f293a29d03304",
+    "evaluation/commun.py": "4c2b5ebe9306fe5ff26c838902444e3822ea97536b40db5af9585d1a476591dc",
+    "evaluation/mesures.py": "4f436dd9e9276db33cbdadf4749fdede7e5a589ce603dcbb7324100a9e7b9b20"
+  },
+  "base_contenu_sha256": "038e50ebe738da6674a0e54d33a47446b3572fdfd47c53686230b792aee0818f"
+}

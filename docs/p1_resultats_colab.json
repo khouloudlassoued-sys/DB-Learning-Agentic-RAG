@@ -1,0 +1,19 @@
+{
+  "provenance": "Valeurs transcrites des sorties de notebooks/executions/P1_colab_execution_2026-12-24.ipynb (Google Colab, 24/12/2026). Aucune valeur n'est estimée.",
+  "modele": "qwen/qwen3.8-27b",
+  "sonde_quotas": {"requetes_par_jour": 100, "tokens_par_minute": 8000, "tokens_consommes": 19},
+  "epreuves": [
+    {"n": 1, "titre": "Question documentaire", "reussi": true, "appels": 1, "tokens": 660},
+    {"n": 2, "titre": "Question de données (SQL)", "reussi": true, "appels": 1, "tokens": 727},
+    {"n": 3, "titre": "Question d'actualité (Web)", "reussi": true, "appels": 1, "tokens": 655},
+    {"n": 4, "titre": "Salutation sans outil", "reussi": true, "appels": 1, "tokens": 707},
+    {"n": 5, "titre": "Combinaison SQL + Documents", "reussi": false, "appels": 4, "tokens": 4107},
+    {"n": 6, "titre": "Correction d'une erreur SQL", "reussi": true, "appels": 1, "tokens": 715},
+    {"n": 7, "titre": "Critic, sortie structurée", "reussi": true, "appels": 1, "tokens": 203},
+    {"n": 8, "titre": "Rédaction et citations", "reussi": true, "appels": 1, "tokens": 848}
+  ],
+  "trace_epreuve_5": {
+    "outils": ["query_sql", "query_sql", "query_sql", "query_sql"],
+    "dernier_texte": "Le résultat est identique quelle que soit la requête, ce qui est anormal. Je vais tester une requête très simple pour vérifier le fonctionnement de l'outil."
+  }
+}

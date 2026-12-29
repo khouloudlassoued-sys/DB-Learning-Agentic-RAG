@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 430" width="100%" style="max-width:980px" font-family="Arial, sans-serif">
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#444"/></marker></defs>
+<rect width="980" height="430" fill="#fff"/>
+<rect x="20" y="20" width="250" height="350" rx="10" fill="#fafafa" stroke="#999"/>
+<text x="34" y="43" font-size="12" text-anchor="start" fill="#1c1c1c" font-weight="bold">S2 : Single Agent</text>
+<rect x="75" y="60" width="140" height="46" rx="8" fill="#fdf0dd" stroke="#b36b00" stroke-width="1.5"/>
+<text x="145.0" y="79.5" font-size="14" text-anchor="middle" fill="#1c1c1c" font-weight="bold">Agent</text>
+<text x="145.0" y="96.5" font-size="12" text-anchor="middle" fill="#1c1c1c">choisit et rédige</text>
+<path d="M145 106V132H68V268" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="32" y="270" width="72" height="46" rx="8" fill="#eaf4ea" stroke="#3c7a3c" stroke-width="1.5"/>
+<text x="68.0" y="298.0" font-size="12" text-anchor="middle" fill="#1c1c1c" font-weight="bold">Documents</text>
+<path d="M145 106V268" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="109" y="270" width="72" height="46" rx="8" fill="#eaf4ea" stroke="#3c7a3c" stroke-width="1.5"/>
+<text x="145.0" y="298.0" font-size="12" text-anchor="middle" fill="#1c1c1c" font-weight="bold">SQL</text>
+<path d="M145 106V132H222V268" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="186" y="270" width="72" height="46" rx="8" fill="#eaf4ea" stroke="#3c7a3c" stroke-width="1.5"/>
+<text x="222.0" y="298.0" font-size="12" text-anchor="middle" fill="#1c1c1c" font-weight="bold">Web</text>
+<text x="145" y="346" font-size="12" text-anchor="middle" fill="#1c1c1c">1 agent, 1 contexte</text>
+<rect x="290" y="20" width="250" height="350" rx="10" fill="#fafafa" stroke="#999"/>
+<text x="304" y="43" font-size="12" text-anchor="start" fill="#1c1c1c" font-weight="bold">S3 : Single Agent + MCP</text>
+<rect x="345" y="60" width="140" height="46" rx="8" fill="#fdf0dd" stroke="#b36b00" stroke-width="1.5"/>
+<text x="415.0" y="79.5" font-size="14" text-anchor="middle" fill="#1c1c1c" font-weight="bold">Agent</text>
+<text x="415.0" y="96.5" font-size="12" text-anchor="middle" fill="#1c1c1c">choisit et rédige</text>
+<path d="M415 106V132H338V268" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="302" y="270" width="72" height="46" rx="8" fill="#eaf4ea" stroke="#3c7a3c" stroke-width="1.5"/>
+<text x="338.0" y="298.0" font-size="12" text-anchor="middle" fill="#1c1c1c" font-weight="bold">Documents</text>
+<path d="M415 106V158" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="375" y="160" width="80" height="48" rx="8" fill="#e8eef7" stroke="#2f5d8c" stroke-width="1.5"/>
+<text x="415.0" y="180.5" font-size="13" text-anchor="middle" fill="#1c1c1c" font-weight="bold">MCP</text>
+<text x="415.0" y="197.5" font-size="12" text-anchor="middle" fill="#1c1c1c">serveur</text>
+<path d="M415 208V268" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="379" y="270" width="72" height="46" rx="8" fill="#eaf4ea" stroke="#3c7a3c" stroke-width="1.5"/>
+<text x="415.0" y="298.0" font-size="12" text-anchor="middle" fill="#1c1c1c" font-weight="bold">SQL</text>
+<path d="M415 106V132H492V268" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="456" y="270" width="72" height="46" rx="8" fill="#eaf4ea" stroke="#3c7a3c" stroke-width="1.5"/>
+<text x="492.0" y="298.0" font-size="12" text-anchor="middle" fill="#1c1c1c" font-weight="bold">Web</text>
+<text x="415" y="346" font-size="12" text-anchor="middle" fill="#1c1c1c">1 agent, 1 contexte</text>
+<rect x="560" y="20" width="400" height="350" rx="10" fill="#fafafa" stroke="#999"/>
+<text x="574" y="43" font-size="12" text-anchor="start" fill="#1c1c1c" font-weight="bold">S4 : Multi-Agent</text>
+<rect x="675" y="60" width="170" height="46" rx="8" fill="#fdf0dd" stroke="#b36b00" stroke-width="1.5"/>
+<text x="760.0" y="79.5" font-size="14" text-anchor="middle" fill="#1c1c1c" font-weight="bold">Superviseur</text>
+<text x="760.0" y="96.5" font-size="12" text-anchor="middle" fill="#1c1c1c">délègue et rédige</text>
+<path d="M760 106V132H632V160" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="574" y="162" width="116" height="48" rx="8" fill="#fdf0dd" stroke="#b36b00" stroke-width="1.5"/>
+<text x="632.0" y="182.5" font-size="12" text-anchor="middle" fill="#1c1c1c" font-weight="bold">Agent Documents</text>
+<text x="632.0" y="199.5" font-size="12" text-anchor="middle" fill="#1c1c1c">cherche et trie</text>
+<path d="M632 210V268" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="590" y="270" width="84" height="46" rx="8" fill="#eaf4ea" stroke="#3c7a3c" stroke-width="1.5"/>
+<text x="632.0" y="298.0" font-size="12" text-anchor="middle" fill="#1c1c1c" font-weight="bold">Documents</text>
+<path d="M760 106V160" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="702" y="162" width="116" height="48" rx="8" fill="#fdf0dd" stroke="#b36b00" stroke-width="1.5"/>
+<text x="760.0" y="182.5" font-size="12" text-anchor="middle" fill="#1c1c1c" font-weight="bold">Agent SQL</text>
+<text x="760.0" y="199.5" font-size="12" text-anchor="middle" fill="#1c1c1c">cherche et trie</text>
+<path d="M760 210V268" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="718" y="270" width="84" height="46" rx="8" fill="#eaf4ea" stroke="#3c7a3c" stroke-width="1.5"/>
+<text x="760.0" y="298.0" font-size="12" text-anchor="middle" fill="#1c1c1c" font-weight="bold">SQL</text>
+<path d="M760 106V132H888V160" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="830" y="162" width="116" height="48" rx="8" fill="#fdf0dd" stroke="#b36b00" stroke-width="1.5"/>
+<text x="888.0" y="182.5" font-size="12" text-anchor="middle" fill="#1c1c1c" font-weight="bold">Agent Web</text>
+<text x="888.0" y="199.5" font-size="12" text-anchor="middle" fill="#1c1c1c">cherche et trie</text>
+<path d="M888 210V268" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="846" y="270" width="84" height="46" rx="8" fill="#eaf4ea" stroke="#3c7a3c" stroke-width="1.5"/>
+<text x="888.0" y="298.0" font-size="12" text-anchor="middle" fill="#1c1c1c" font-weight="bold">Web</text>
+<text x="760" y="346" font-size="12" text-anchor="middle" fill="#1c1c1c">4 agents, 4 contextes séparés</text>
+<rect x="20" y="394" width="18" height="14" rx="3" fill="#fdf0dd" stroke="#b36b00"/>
+<text x="48" y="405" font-size="12" text-anchor="start" fill="#1c1c1c">décision du LLM</text>
+<rect x="162.0" y="394" width="18" height="14" rx="3" fill="#e8eef7" stroke="#2f5d8c"/>
+<text x="190.0" y="405" font-size="12" text-anchor="start" fill="#1c1c1c">code Python</text>
+<rect x="278.4" y="394" width="18" height="14" rx="3" fill="#eaf4ea" stroke="#3c7a3c"/>
+<text x="306.4" y="405" font-size="12" text-anchor="start" fill="#1c1c1c">source de données</text>
+</svg>

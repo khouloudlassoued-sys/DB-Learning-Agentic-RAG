@@ -1,0 +1,46 @@
+{
+  "date_utc": "2026-12-24T22:30:41+00:00",
+  "conforme": true,
+  "controles": [
+    {
+      "controle": "Document Tool T1",
+      "reussi": true,
+      "detail": "9 passages, mêmes et dans le même ordre"
+    },
+    {
+      "controle": "Document Tool T2",
+      "reussi": true,
+      "detail": "9 passages, mêmes et dans le même ordre"
+    },
+    {
+      "controle": "Document Tool T3",
+      "reussi": true,
+      "detail": "11 passages, mêmes et dans le même ordre"
+    },
+    {
+      "controle": "Document Tool T4",
+      "reussi": true,
+      "detail": "7 passages, mêmes et dans le même ordre"
+    },
+    {
+      "controle": "Document Tool T5",
+      "reussi": true,
+      "detail": "6 passages, mêmes et dans le même ordre"
+    },
+    {
+      "controle": "Documents + SQL, vrais outils",
+      "reussi": true,
+      "detail": "La notion la plus faible est « Valeur NULL », avec 8.33 [S-d6a97ce0]. Le cours l'explique [D27]."
+    },
+    {
+      "controle": "Requêtes sous la limite de tokens",
+      "reussi": true,
+      "detail": "5364 estimés au maximum, sortie comprise, limite 6000"
+    },
+    {
+      "controle": "Web, code réel et serveur simulé",
+      "reussi": true,
+      "detail": ""
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "provenance": "Valeurs transcrites du message de validation du 24/12/2026, après exécution complète de P2_colab.ipynb dans Google Colab. Le fichier results/p2/bilan.json de cette exécution est la source primaire ; il se trouve sur Google Drive.",
+  "date_validation": "2026-12-24",
+  "python": "3.13.18",
+  "sqlite": "3.45.1",
+  "tests": {"reussis": 129, "total": 129, "duree_s": 8.65},
+  "criteres": [
+    {"nom": "C1 Base et contraintes", "reussis": 16, "total": 16},
+    {"nom": "C2 Format commun des preuves", "reussis": 12, "total": 12},
+    {"nom": "C3 Exactitude des résultats SQL", "reussis": 18, "total": 18},
+    {"nom": "C4 Sécurité SQL", "reussis": 60, "total": 60},
+    {"nom": "C5 Limites et gestion des erreurs", "reussis": 17, "total": 17},
+    {"nom": "C6 Intégration LangChain", "reussis": 6, "total": 6}
+  ],
+  "base": {"notions": 12, "exercices": 30, "tentatives": 150, "graine": 20260022, "empreinte_identique": true},
+  "tokens_groq": 0,
+  "bilan": "P2 VALIDABLE"
+}

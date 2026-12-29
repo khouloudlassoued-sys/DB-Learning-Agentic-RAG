@@ -1,0 +1,29 @@
+# .streamlit/config.toml — DB Learning AI
+# Thème Streamlit 1.52.2 (paramètres officiellement pris en charge).
+# Complète src/app/style.css pour les classes personnalisées.
+# Ne pas versionner .streamlit/secrets.toml (exclu par .gitignore).
+
+[theme]
+# Fond principal : blanc
+backgroundColor = "#ffffff"
+
+# Fond de la barre latérale : gris clair
+secondaryBackgroundColor = "#f0f2f6"
+
+# Texte principal : bleu nuit
+textColor = "#1a2e4a"
+
+# Couleur d'accentuation : bleu (actions principales, liens, boutons)
+primaryColor = "#1f6feb"
+
+# Police lisible pour un contexte universitaire
+font = "sans serif"
+
+[server]
+# Désactive le rechargement automatique sur modification de fichier
+# (utile en démonstration pour éviter les interruptions).
+# Mettre à true pendant le développement.
+runOnSave = false
+
+# Colab : headless activé via la ligne de commande (--server.headless=true).
+# Ne pas le forcer ici pour conserver le comportement local par défaut.

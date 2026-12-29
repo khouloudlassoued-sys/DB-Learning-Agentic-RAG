@@ -1,0 +1,62 @@
+{
+  "description": "Pour chaque phase : zones de travail lues par la sauvegarde, fichiers attendus, fichiers de référence dont l'empreinte est notée. Les phases P6 à P9 sont prévisionnelles.",
+  "phases": {
+    "P1": {
+      "travail": ["results/p1"],
+      "fichiers": [
+        {"source": "results/p1/empreintes.json", "role": "Contrôle SHA-256 du code et des données du RAG", "obligatoire": true},
+        {"source": "results/p1/parite.json", "role": "Parité du retriever, T1 à T5", "obligatoire": true},
+        {"source": "results/p1/quotas.json", "role": "Limites Groq relevées", "obligatoire": true},
+        {"source": "results/p1/tool_calling_qwen3.8-27b.jsonl", "role": "Huit épreuves de Tool Calling", "obligatoire": true}
+      ],
+      "references": ["requirements.txt", "data/rag/index/index_c2.json", "data/rag/index/recherche_config.json", "data/rag/generation_config.json"]
+    },
+    "P2": {
+      "travail": ["results/p2"],
+      "fichiers": [{"source": "results/p2/bilan.json", "role": "Six critères et résultat de chaque test", "obligatoire": true}],
+      "references": ["sql/schema.sql", "sql/creer_base.py", "sql/suivi_apprentissage.sqlite", "src/agentic/outils/sql_noyau.py", "src/agentic/outils/commun.py"]
+    },
+    "P3": {
+      "travail": ["results/p3"],
+      "fichiers": [
+        {"source": "results/p3/tests.log", "role": "Sortie complète des tests simulés", "obligatoire": true},
+        {"source": "results/p3/recherches.json", "role": "Quatre recherches Tavily réelles, contrôles et quota", "obligatoire": true}
+      ],
+      "references": ["src/agentic/outils/web.py", "src/agentic/outils/commun.py"]
+    },
+    "P4": {
+      "travail": ["results/p4"],
+      "fichiers": [
+        {"source": "results/p4/tests.log", "role": "Sortie complète des tests", "obligatoire": true},
+        {"source": "results/p4/validation.json", "role": "Contrôles des jeux DEV et TEST", "obligatoire": true},
+        {"source": "results/p4/validation.md", "role": "Les mêmes contrôles, version lisible", "obligatoire": true},
+        {"source": "evaluation/jeux/manifeste.json", "nom": "P4_gel_test.json", "role": "Gel du TEST : empreintes et relecture", "obligatoire": true}
+      ],
+      "references": ["evaluation/jeux/dev_v1.json", "evaluation/jeux/test_v1.json", "evaluation/mesures.py", "evaluation/commun.py"]
+    },
+    "P5": {
+      "travail": ["results/p5"],
+      "fichiers": [
+        {"source": "results/p5/tests.log", "role": "Sortie complète des tests avec un LLM simulé", "obligatoire": true},
+        {"source": "results/p5/integration.json", "role": "Vrais outils, LLM simulé", "obligatoire": true},
+        {"source": "results/p5/trace_integration.jsonl", "role": "Trace de l'intégration", "obligatoire": false},
+        {"source": "results/p5/essais_reels.jsonl", "role": "Régression, scénarios et questions DEV avec Qwen", "obligatoire": true},
+        {"source": "results/p5/trace.jsonl", "role": "Événements de chaque essai réel", "obligatoire": true}
+      ],
+      "references": ["src/agentic/config.py", "src/agentic/prompts.py", "src/agentic/graphe.py", "src/agentic/verification.py", "src/agentic/garde_fous.py", "evaluation/jeux/dev_v1.json"]
+    },
+    "P6": {"travail": ["results/p6"], "fichiers": [{"source": "results/p6/tests.log", "role": "Tests de l'interface", "obligatoire": true}], "references": ["src/agentic/config.py"]},
+    "P7": {
+      "travail": ["results/evaluation"],
+      "fichiers": [
+        {"source": "results/evaluation/test/S0.jsonl", "role": "Réponses du RAG classique", "obligatoire": true},
+        {"source": "results/evaluation/test/S1.jsonl", "role": "Réponses du Single Agent, documents seuls", "obligatoire": true},
+        {"source": "results/evaluation/test/S2.jsonl", "role": "Réponses du Single Agent, trois sources", "obligatoire": true}
+      ],
+      "references": ["evaluation/jeux/test_v1.json", "evaluation/jeux/manifeste.json", "evaluation/mesures.py", "src/agentic/config.py", "src/agentic/prompts.py"]
+    },
+    "P8a": {"travail": ["results/p8a"], "fichiers": [{"source": "results/p8a/tests.log", "role": "Parité, découverte, sécurité et pannes MCP", "obligatoire": true}], "references": ["src/agentic/outils/sql_noyau.py"]},
+    "P8b": {"travail": ["results/p8b"], "fichiers": [{"source": "results/p8b/tests.log", "role": "Tests de l'orchestrateur et des trois agents", "obligatoire": true}], "references": ["src/agentic/config.py"]},
+    "P9": {"travail": ["results/p9"], "fichiers": [{"source": "results/p9/tests.log", "role": "Suite complète sur un clone neuf", "obligatoire": true}], "references": ["requirements.txt"]}
+  }
+}

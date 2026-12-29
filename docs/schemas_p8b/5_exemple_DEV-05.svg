@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 600" width="100%" style="max-width:980px" font-family="Arial, sans-serif">
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#444"/></marker></defs>
+<rect width="980" height="600" fill="#fff"/>
+<rect x="22" y="16" width="136" height="34" rx="8" fill="#ffffff" stroke="#444" stroke-width="1.5"/>
+<text x="90.0" y="38.0" font-size="13" text-anchor="middle" fill="#1c1c1c" font-weight="bold">Utilisateur</text>
+<path d="M90 50V560" fill="none" stroke="#aaa" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="242" y="16" width="136" height="34" rx="8" fill="#fdf0dd" stroke="#b36b00" stroke-width="1.5"/>
+<text x="310.0" y="38.0" font-size="13" text-anchor="middle" fill="#1c1c1c" font-weight="bold">Superviseur</text>
+<path d="M310 50V560" fill="none" stroke="#aaa" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="472" y="16" width="136" height="34" rx="8" fill="#fdf0dd" stroke="#b36b00" stroke-width="1.5"/>
+<text x="540.0" y="38.0" font-size="13" text-anchor="middle" fill="#1c1c1c" font-weight="bold">Agent SQL</text>
+<path d="M540 50V560" fill="none" stroke="#aaa" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="672" y="16" width="136" height="34" rx="8" fill="#fdf0dd" stroke="#b36b00" stroke-width="1.5"/>
+<text x="740.0" y="38.0" font-size="13" text-anchor="middle" fill="#1c1c1c" font-weight="bold">Agent Documents</text>
+<path d="M740 50V560" fill="none" stroke="#aaa" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="842" y="16" width="136" height="34" rx="8" fill="#fdf0dd" stroke="#b36b00" stroke-width="1.5"/>
+<text x="910.0" y="38.0" font-size="13" text-anchor="middle" fill="#1c1c1c" font-weight="bold">Critic</text>
+<path d="M910 50V560" fill="none" stroke="#aaa" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M96 80H304" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#f)"/>
+<text x="200.0" y="73" font-size="12" text-anchor="middle" fill="#1c1c1c">question DEV-05</text>
+<circle cx="310" cy="106" r="11" fill="#fdf0dd" stroke="#b36b00" stroke-width="1.5"/>
+<text x="310" y="110" font-size="12" text-anchor="middle" fill="#1c1c1c" font-weight="bold">1</text>
+<text x="328" y="110" font-size="12" text-anchor="start" fill="#1c1c1c">choisit SQL</text>
+<path d="M316 140H534" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#f)"/>
+<text x="425.0" y="133" font-size="12" text-anchor="middle" fill="#1c1c1c">mission : notion la plus faible de E08</text>
+<circle cx="540" cy="166" r="11" fill="#fdf0dd" stroke="#b36b00" stroke-width="1.5"/>
+<text x="540" y="170" font-size="12" text-anchor="middle" fill="#1c1c1c" font-weight="bold">2</text>
+<text x="558" y="170" font-size="12" text-anchor="start" fill="#1c1c1c">écrit la requête</text>
+<circle cx="540" cy="198" r="11" fill="#fdf0dd" stroke="#b36b00" stroke-width="1.5"/>
+<text x="540" y="202" font-size="12" text-anchor="middle" fill="#1c1c1c" font-weight="bold">3</text>
+<text x="558" y="202" font-size="12" text-anchor="start" fill="#1c1c1c">garde 1 résultat</text>
+<path d="M534 232H316" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#f)"/>
+<text x="425.0" y="225" font-size="12" text-anchor="middle" fill="#1c1c1c">S-44729d2f : Entité faible, 6.5</text>
+<circle cx="310" cy="258" r="11" fill="#fdf0dd" stroke="#b36b00" stroke-width="1.5"/>
+<text x="310" y="262" font-size="12" text-anchor="middle" fill="#1c1c1c" font-weight="bold">4</text>
+<text x="328" y="262" font-size="12" text-anchor="start" fill="#1c1c1c">utilise ce résultat</text>
+<path d="M316 292H734" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#f)"/>
+<text x="525.0" y="285" font-size="12" text-anchor="middle" fill="#1c1c1c">mission : définir « Entité faible »</text>
+<circle cx="740" cy="318" r="11" fill="#fdf0dd" stroke="#b36b00" stroke-width="1.5"/>
+<text x="740" y="322" font-size="12" text-anchor="middle" fill="#1c1c1c" font-weight="bold">5</text>
+<text x="758" y="322" font-size="12" text-anchor="start" fill="#1c1c1c">écrit la recherche</text>
+<circle cx="740" cy="350" r="11" fill="#fdf0dd" stroke="#b36b00" stroke-width="1.5"/>
+<text x="740" y="354" font-size="12" text-anchor="middle" fill="#1c1c1c" font-weight="bold">6</text>
+<text x="758" y="354" font-size="12" text-anchor="start" fill="#1c1c1c">garde 2 passages sur 9</text>
+<path d="M734 384H316" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#f)"/>
+<text x="525.0" y="377" font-size="12" text-anchor="middle" fill="#1c1c1c">D54, D67</text>
+<circle cx="310" cy="414" r="11" fill="#fdf0dd" stroke="#b36b00" stroke-width="1.5"/>
+<text x="310" y="418" font-size="12" text-anchor="middle" fill="#1c1c1c" font-weight="bold">7</text>
+<text x="328" y="418" font-size="12" text-anchor="start" fill="#1c1c1c">rédige avec les citations</text>
+<path d="M316 448H904" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#f)"/>
+<text x="610.0" y="441" font-size="12" text-anchor="middle" fill="#1c1c1c">réponse et preuves brutes citées</text>
+<circle cx="910" cy="474" r="11" fill="#fdf0dd" stroke="#b36b00" stroke-width="1.5"/>
+<text x="910" y="478" font-size="12" text-anchor="middle" fill="#1c1c1c" font-weight="bold">8</text>
+<text x="892" y="478" font-size="12" text-anchor="end" fill="#1c1c1c">compare</text>
+<path d="M904 508H316" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#f)"/>
+<text x="610.0" y="501" font-size="12" text-anchor="middle" fill="#1c1c1c">aucun problème</text>
+<path d="M304 546H96" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#f)"/>
+<text x="200.0" y="539" font-size="12" text-anchor="middle" fill="#1c1c1c">réponse [S-…] [D54]</text>
+<text x="20" y="586" font-size="12" text-anchor="start" fill="#1c1c1c">Chaque cercle numéroté est un appel au LLM : 4 pour le superviseur et le Critic, 4 pour les spécialistes. Les recherches ne coûtent pas de tokens Groq.</text>
+</svg>

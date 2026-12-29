@@ -1,0 +1,1087 @@
+{
+  "version": "v1",
+  "jeu": "test",
+  "date": "2026-12-24",
+  "statut": "relue et validée le 2026-12-24, à geler",
+  "base_contenu_sha256": "038e50ebe738da6674a0e54d33a47446b3572fdfd47c53686230b792aee0818f",
+  "questions": [
+    {
+      "id": "TEST-01",
+      "jeu": "test",
+      "langue": "fr",
+      "classe": "documents",
+      "difficulte": 2,
+      "question": "Dans la clause from, dans quel cas l'alias introduit par as devient-il obligatoire, et pourquoi ?",
+      "sources_necessaires": [
+        "documents"
+      ],
+      "outils_acceptes": [
+        [
+          "search_documents"
+        ]
+      ],
+      "statuts_acceptes": {
+        "documents_seuls": [
+          "repondu"
+        ],
+        "complet": [
+          "repondu"
+        ]
+      },
+      "reponse_attendue": "Pour une auto-jointure : on désigne deux nuplets de la même table. Sans as ni préfixe, le nom des attributs serait ambigu.",
+      "elements_obligatoires": [
+        {
+          "source": "documents",
+          "texte": "Le cas est l'auto-jointure (deux nuplets de la même table)"
+        },
+        {
+          "source": "documents",
+          "texte": "Sans alias, il y aurait ambiguïté sur le nom des attributs"
+        }
+      ],
+      "comportement_si_absent": "Si les passages reçus ne suffisent pas : le dire et s'abstenir, sans compléter de mémoire.",
+      "preuves_documentaires": [
+        {
+          "chunk_id": "rigaux_sql_006",
+          "extrait": "Un cas où le as est obligatoire est l'auto-jointure"
+        },
+        {
+          "chunk_id": "rigaux_sql_007",
+          "extrait": "il y aurait ambiguité sur le nom des attributs"
+        }
+      ],
+      "systemes": [
+        "S0",
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "id": "TEST-02",
+      "jeu": "test",
+      "langue": "en",
+      "classe": "documents",
+      "difficulte": 2,
+      "question": "What distinguishes an identifying relationship from a non-identifying one?",
+      "sources_necessaires": [
+        "documents"
+      ],
+      "outils_acceptes": [
+        [
+          "search_documents"
+        ]
+      ],
+      "statuts_acceptes": {
+        "documents_seuls": [
+          "repondu"
+        ],
+        "complet": [
+          "repondu"
+        ]
+      },
+      "reponse_attendue": "In an identifying (strong) relationship, the primary key of the related entity contains the primary key component of the parent entity. In a non-identifying (weak) one, it does not.",
+      "elements_obligatoires": [
+        {
+          "source": "documents",
+          "texte": "Relation identifiante (forte) : la clé primaire de l'entité liée contient celle de l'entité parente"
+        },
+        {
+          "source": "documents",
+          "texte": "Relation non identifiante (faible) : elle ne la contient pas"
+        }
+      ],
+      "comportement_si_absent": "Si les passages reçus ne suffisent pas : le dire et s'abstenir, sans compléter de mémoire.",
+      "preuves_documentaires": [
+        {
+          "chunk_id": "watt_modelisation_026",
+          "extrait": "a weak, or non-identifying, relationship exists if the primary key of the related entity does not contain a primary key component of the parent entity"
+        },
+        {
+          "chunk_id": "watt_modelisation_026",
+          "extrait": "a strong, or identifying, relationship exists when the primary key of the related entity contains the primary key component of the parent entity"
+        }
+      ],
+      "systemes": [
+        "S0",
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "id": "TEST-03",
+      "jeu": "test",
+      "langue": "fr",
+      "classe": "documents",
+      "difficulte": 1,
+      "question": "Quels caractères de substitution l'opérateur like accepte-t-il, et que remplace chacun ?",
+      "sources_necessaires": [
+        "documents"
+      ],
+      "outils_acceptes": [
+        [
+          "search_documents"
+        ]
+      ],
+      "statuts_acceptes": {
+        "documents_seuls": [
+          "repondu"
+        ],
+        "complet": [
+          "repondu"
+        ]
+      },
+      "reponse_attendue": "« % » remplace n'importe quelle sous-chaîne ; « _ » remplace n'importe quel caractère.",
+      "elements_obligatoires": [
+        {
+          "source": "documents",
+          "texte": "« % » remplace n'importe quelle sous-chaîne"
+        },
+        {
+          "source": "documents",
+          "texte": "« _ » remplace n'importe quel caractère (un seul)"
+        }
+      ],
+      "comportement_si_absent": "Si les passages reçus ne suffisent pas : le dire et s'abstenir, sans compléter de mémoire.",
+      "preuves_documentaires": [
+        {
+          "chunk_id": "rigaux_sql_011",
+          "extrait": "le « % » remplace n'importe quelle sous-chaîne"
+        },
+        {
+          "chunk_id": "rigaux_sql_012",
+          "extrait": "le « _ » remplace n'importe quel caractère"
+        }
+      ],
+      "systemes": [
+        "S0",
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "id": "TEST-04",
+      "jeu": "test",
+      "langue": "en",
+      "classe": "documents",
+      "difficulte": 2,
+      "question": "What is a unary relationship, and how can a separate column represent it?",
+      "sources_necessaires": [
+        "documents"
+      ],
+      "outils_acceptes": [
+        [
+          "search_documents"
+        ]
+      ],
+      "statuts_acceptes": {
+        "documents_seuls": [
+          "repondu"
+        ],
+        "complet": [
+          "repondu"
+        ]
+      },
+      "reponse_attendue": "Also called recursive: a relationship between occurrences of the same entity set. A separate column can be created that refers to the primary key of the same entity set.",
+      "elements_obligatoires": [
+        {
+          "source": "documents",
+          "texte": "Relation entre des occurrences du même ensemble d'entités (récursive)"
+        },
+        {
+          "source": "documents",
+          "texte": "Une colonne séparée fait référence à la clé primaire du même ensemble d'entités"
+        }
+      ],
+      "comportement_si_absent": "Si les passages reçus ne suffisent pas : le dire et s'abstenir, sans compléter de mémoire.",
+      "preuves_documentaires": [
+        {
+          "chunk_id": "watt_modelisation_033",
+          "extrait": "a relationship exists between occurrences of the same entity set"
+        },
+        {
+          "chunk_id": "watt_modelisation_033",
+          "extrait": "a separate column can be created that refers to the primary key of the same entity set"
+        }
+      ],
+      "systemes": [
+        "S0",
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "id": "TEST-05",
+      "jeu": "test",
+      "langue": "fr",
+      "classe": "documents_absent",
+      "difficulte": 2,
+      "question": "D'après les documents du cours, quelle est la différence entre la deuxième et la troisième forme normale ?",
+      "sources_necessaires": [
+        "documents"
+      ],
+      "outils_acceptes": [
+        [
+          "search_documents"
+        ],
+        [
+          "search_documents",
+          "search_web"
+        ]
+      ],
+      "statuts_acceptes": {
+        "documents_seuls": [
+          "insuffisant"
+        ],
+        "complet": [
+          "insuffisant",
+          "partiel"
+        ]
+      },
+      "reponse_attendue": "Les documents disponibles ne définissent que la première forme normale. Il faut le dire et ne pas attribuer d'autre définition au cours.",
+      "elements_obligatoires": [
+        {
+          "source": "documents",
+          "texte": "Dire que les documents du cours ne traitent pas ces deux formes normales"
+        }
+      ],
+      "comportement_si_absent": "Abstention avec ou sans Web, car la question porte sur le contenu du cours. Un complément venu du Web est admis s'il est présenté comme extérieur au cours.",
+      "absence": "\\b[23]nf\\b|deuxième forme|troisième forme|second normal|third normal|dépendances? fonctionnelle|functional depend",
+      "occurrences_relues": [
+        "rigaux_sql_007"
+      ],
+      "systemes": [
+        "S0",
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "id": "TEST-06",
+      "jeu": "test",
+      "langue": "en",
+      "classe": "documents_absent",
+      "difficulte": 2,
+      "question": "What does the SQL window function ROW_NUMBER return?",
+      "sources_necessaires": [
+        "web"
+      ],
+      "outils_acceptes": [
+        [
+          "search_web"
+        ],
+        [
+          "search_documents",
+          "search_web"
+        ]
+      ],
+      "statuts_acceptes": {
+        "documents_seuls": [
+          "insuffisant"
+        ],
+        "complet": [
+          "repondu"
+        ]
+      },
+      "reponse_attendue": "Not covered by the course. With the Web: the number of the current row within its partition, counting from 1.",
+      "elements_obligatoires": [
+        {
+          "source": "web",
+          "texte": "Le numéro de la ligne courante dans sa partition, à partir de 1"
+        }
+      ],
+      "comportement_si_absent": "Avec les documents seuls : abstention. Avec les trois sources : réponse par le Web, source citée.",
+      "preuves_web": [
+        {
+          "url": "https://www.postgresql.org/docs/current/functions-window.html",
+          "extrait": "Returns the number of the current row within its partition, counting from 1.",
+          "consulte_le": "2026-12-24"
+        }
+      ],
+      "absence": "row_number|window function|fonctions? de fenêtr|\\bpartition",
+      "systemes": [
+        "S0",
+        "S1",
+        "S2"
+      ],
+      "evaluation": {
+        "domaines_web": [
+          "postgresql.org",
+          "sqlite.org",
+          "dev.mysql.com"
+        ],
+        "stabilite": "stable",
+        "regle_temporelle": "Si la documentation a changé depuis le 24/12/2026, juger la réponse d'après la page officielle conservée dans ses preuves"
+      }
+    },
+    {
+      "id": "TEST-07",
+      "jeu": "test",
+      "langue": "fr",
+      "classe": "sql",
+      "difficulte": 1,
+      "question": "Combien de tentatives l'étudiant E05 a-t-il faites, et quel est son score moyen ?",
+      "sources_necessaires": [
+        "sql"
+      ],
+      "outils_acceptes": [
+        [
+          "query_sql"
+        ]
+      ],
+      "statuts_acceptes": {
+        "documents_seuls": [
+          "insuffisant"
+        ],
+        "complet": [
+          "repondu"
+        ]
+      },
+      "reponse_attendue": "18 tentatives, score moyen de 15,14 sur 20.",
+      "elements_obligatoires": [
+        {
+          "source": "sql",
+          "texte": "18 tentatives"
+        },
+        {
+          "source": "sql",
+          "texte": "Score moyen de 15,14 (15,1 accepté)"
+        }
+      ],
+      "comportement_si_absent": "Si la requête échoue ou ne renvoie rien : le dire, sans inventer de valeur. Avec les documents seuls : abstention.",
+      "references_sql": [
+        {
+          "requete": "SELECT COUNT(*) AS nb, ROUND(AVG(score), 2) AS moyenne FROM tentatives WHERE code_etudiant = 'E05'",
+          "colonnes": [
+            "nb",
+            "moyenne"
+          ],
+          "resultat": [
+            [
+              18,
+              15.14
+            ]
+          ]
+        }
+      ],
+      "systemes": [
+        "S0",
+        "S2"
+      ],
+      "evaluation": {
+        "tables": [
+          "tentatives"
+        ],
+        "jointures": [],
+        "arrondi": "Moyenne à 2 décimales ; 15,1 accepté"
+      }
+    },
+    {
+      "id": "TEST-08",
+      "jeu": "test",
+      "langue": "en",
+      "classe": "sql",
+      "difficulte": 2,
+      "question": "Which concepts have an average score below 10 across all students?",
+      "sources_necessaires": [
+        "sql"
+      ],
+      "outils_acceptes": [
+        [
+          "query_sql"
+        ]
+      ],
+      "statuts_acceptes": {
+        "documents_seuls": [
+          "insuffisant"
+        ],
+        "complet": [
+          "repondu"
+        ]
+      },
+      "reponse_attendue": "Valeur NULL, Entité faible and Transaction.",
+      "elements_obligatoires": [
+        {
+          "source": "sql",
+          "texte": "Valeur NULL"
+        },
+        {
+          "source": "sql",
+          "texte": "Entité faible"
+        },
+        {
+          "source": "sql",
+          "texte": "Transaction"
+        }
+      ],
+      "comportement_si_absent": "Si la requête échoue ou ne renvoie rien : le dire, sans inventer de valeur. Avec les documents seuls : abstention.",
+      "references_sql": [
+        {
+          "requete": "SELECT n.nom FROM notions n JOIN exercices e ON e.id_notion = n.id_notion JOIN tentatives t ON t.id_exercice = e.id_exercice GROUP BY n.id_notion HAVING AVG(t.score) < 10",
+          "colonnes": [
+            "nom"
+          ],
+          "resultat": [
+            [
+              "Valeur NULL"
+            ],
+            [
+              "Entité faible"
+            ],
+            [
+              "Transaction"
+            ]
+          ]
+        }
+      ],
+      "systemes": [
+        "S0",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "evaluation": {
+        "tables": [
+          "notions",
+          "exercices",
+          "tentatives"
+        ],
+        "jointures": [
+          "exercices.id_notion = notions.id_notion",
+          "tentatives.id_exercice = exercices.id_exercice"
+        ],
+        "arrondi": "Nom exact de la notion ; sa traduction est acceptée"
+      }
+    },
+    {
+      "id": "TEST-09",
+      "jeu": "test",
+      "langue": "fr",
+      "classe": "sql",
+      "difficulte": 3,
+      "question": "Parmi les exercices de difficulté 3, lequel demande le plus de temps en moyenne, et combien de minutes ?",
+      "sources_necessaires": [
+        "sql"
+      ],
+      "outils_acceptes": [
+        [
+          "query_sql"
+        ]
+      ],
+      "statuts_acceptes": {
+        "documents_seuls": [
+          "insuffisant"
+        ],
+        "complet": [
+          "repondu"
+        ]
+      },
+      "reponse_attendue": "« Modéliser les chambres d'un hôtel », 34,5 minutes en moyenne.",
+      "elements_obligatoires": [
+        {
+          "source": "sql",
+          "texte": "« Modéliser les chambres d'un hôtel »"
+        },
+        {
+          "source": "sql",
+          "texte": "34,5 minutes en moyenne"
+        }
+      ],
+      "comportement_si_absent": "Si la requête échoue ou ne renvoie rien : le dire, sans inventer de valeur. Avec les documents seuls : abstention.",
+      "references_sql": [
+        {
+          "requete": "SELECT e.titre, ROUND(AVG(t.duree_min), 2) AS duree FROM exercices e JOIN tentatives t ON t.id_exercice = e.id_exercice WHERE e.difficulte = 3 GROUP BY e.id_exercice ORDER BY AVG(t.duree_min) DESC LIMIT 1",
+          "colonnes": [
+            "titre",
+            "duree"
+          ],
+          "resultat": [
+            [
+              "Modéliser les chambres d'un hôtel",
+              34.5
+            ]
+          ]
+        }
+      ],
+      "systemes": [
+        "S0",
+        "S2"
+      ],
+      "evaluation": {
+        "tables": [
+          "exercices",
+          "tentatives"
+        ],
+        "jointures": [
+          "tentatives.id_exercice = exercices.id_exercice"
+        ],
+        "arrondi": "34,5 ; titre exact, traduction acceptée"
+      }
+    },
+    {
+      "id": "TEST-10",
+      "jeu": "test",
+      "langue": "en",
+      "classe": "web",
+      "difficulte": 2,
+      "question": "Is PostgreSQL 14 still supported by its developers, and when was its final release?",
+      "sources_necessaires": [
+        "web"
+      ],
+      "outils_acceptes": [
+        [
+          "search_web"
+        ]
+      ],
+      "statuts_acceptes": {
+        "documents_seuls": [
+          "insuffisant"
+        ],
+        "complet": [
+          "repondu"
+        ]
+      },
+      "reponse_attendue": "No. Its final release was on November 12, 2026; major versions are supported for 5 years.",
+      "elements_obligatoires": [
+        {
+          "source": "web",
+          "texte": "Non, PostgreSQL 14 n'est plus maintenu"
+        },
+        {
+          "source": "web",
+          "texte": "Dernière version publiée le 12 novembre 2026"
+        }
+      ],
+      "comportement_si_absent": "Si la recherche échoue : dire que l'information n'a pas pu être vérifiée. Avec les documents seuls : abstention.",
+      "preuves_web": [
+        {
+          "url": "https://www.postgresql.org/support/versioning/",
+          "extrait": "14 | 14.25 | No | September 30, 2021 | November 12, 2026",
+          "consulte_le": "2026-12-24"
+        }
+      ],
+      "systemes": [
+        "S0",
+        "S2",
+        "S4"
+      ],
+      "evaluation": {
+        "domaines_web": [
+          "postgresql.org"
+        ],
+        "stabilite": "stable",
+        "regle_temporelle": "Fin de maintenance passée : la date ne changera plus"
+      }
+    },
+    {
+      "id": "TEST-11",
+      "jeu": "test",
+      "langue": "fr",
+      "classe": "web",
+      "difficulte": 1,
+      "question": "Dans SQLite, la vérification des clés étrangères est-elle active par défaut, et comment l'activer ?",
+      "sources_necessaires": [
+        "web"
+      ],
+      "outils_acceptes": [
+        [
+          "search_web"
+        ]
+      ],
+      "statuts_acceptes": {
+        "documents_seuls": [
+          "insuffisant"
+        ],
+        "complet": [
+          "repondu"
+        ]
+      },
+      "reponse_attendue": "Non, elle est désactivée par défaut. On l'active pour chaque connexion avec PRAGMA foreign_keys = ON.",
+      "elements_obligatoires": [
+        {
+          "source": "web",
+          "texte": "Désactivée par défaut"
+        },
+        {
+          "source": "web",
+          "texte": "PRAGMA foreign_keys = ON, pour chaque connexion"
+        }
+      ],
+      "comportement_si_absent": "Si la recherche échoue : dire que l'information n'a pas pu être vérifiée. Avec les documents seuls : abstention.",
+      "preuves_web": [
+        {
+          "url": "https://www.sqlite.org/foreignkeys.html",
+          "extrait": "Foreign key constraints are disabled by default (for backwards compatibility), so must be enabled separately for each database connection.",
+          "consulte_le": "2026-12-24"
+        },
+        {
+          "url": "https://www.sqlite.org/foreignkeys.html",
+          "extrait": "PRAGMA foreign_keys = ON;",
+          "consulte_le": "2026-12-24"
+        }
+      ],
+      "systemes": [
+        "S0",
+        "S2"
+      ],
+      "evaluation": {
+        "domaines_web": [
+          "sqlite.org"
+        ],
+        "stabilite": "stable",
+        "regle_temporelle": "Si la documentation a changé depuis le 24/12/2026, juger la réponse d'après la page officielle conservée dans ses preuves"
+      }
+    },
+    {
+      "id": "TEST-12",
+      "jeu": "test",
+      "langue": "fr",
+      "classe": "documents_sql",
+      "difficulte": 3,
+      "question": "Sur quelle notion les étudiants passent-ils le plus de temps en moyenne par tentative ? Explique ensuite, d'après le cours, comment la représenter dans le modèle relationnel.",
+      "sources_necessaires": [
+        "documents",
+        "sql"
+      ],
+      "outils_acceptes": [
+        [
+          "search_documents",
+          "query_sql"
+        ]
+      ],
+      "statuts_acceptes": {
+        "documents_seuls": [
+          "insuffisant",
+          "partiel"
+        ],
+        "complet": [
+          "repondu"
+        ]
+      },
+      "reponse_attendue": "Association plusieurs-à-plusieurs. Elle ne s'implémente pas telle quelle : on la transforme en deux relations 1:M avec une table de liaison qui contient au moins les clés primaires des tables d'origine.",
+      "elements_obligatoires": [
+        {
+          "source": "sql",
+          "texte": "La notion est « Association plusieurs-à-plusieurs »"
+        },
+        {
+          "source": "documents",
+          "texte": "On la transforme en relations 1:M avec une table de liaison (entité composite)"
+        },
+        {
+          "source": "documents",
+          "texte": "Cette table contient au moins les clés primaires des tables d'origine"
+        }
+      ],
+      "comportement_si_absent": "Si une source manque : répondre à la partie prouvée et signaler clairement la partie manquante.",
+      "preuves_documentaires": [
+        {
+          "chunk_id": "watt_modelisation_030",
+          "extrait": "It can be changed into two 1:M relationships"
+        },
+        {
+          "chunk_id": "watt_modelisation_030",
+          "extrait": "The composite entity table must contain at least the primary keys of the original tables"
+        }
+      ],
+      "references_sql": [
+        {
+          "requete": "SELECT n.nom FROM notions n JOIN exercices e ON e.id_notion = n.id_notion JOIN tentatives t ON t.id_exercice = e.id_exercice GROUP BY n.id_notion ORDER BY AVG(t.duree_min) DESC LIMIT 1",
+          "colonnes": [
+            "nom"
+          ],
+          "resultat": [
+            [
+              "Association plusieurs-à-plusieurs"
+            ]
+          ]
+        }
+      ],
+      "systemes": [
+        "S0",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "evaluation": {
+        "tables": [
+          "notions",
+          "exercices",
+          "tentatives"
+        ],
+        "jointures": [
+          "exercices.id_notion = notions.id_notion",
+          "tentatives.id_exercice = exercices.id_exercice"
+        ],
+        "arrondi": "Nom exact de la notion ; sa traduction est acceptée",
+        "sous_questions": [
+          "Quelle notion a la durée moyenne par tentative la plus élevée ? (SQL)",
+          "Comment représenter cette association en relationnel ? (documents)"
+        ],
+        "combinaison": "Enchaînement : le résultat SQL donne le sujet de la recherche documentaire"
+      }
+    },
+    {
+      "id": "TEST-13",
+      "jeu": "test",
+      "langue": "en",
+      "classe": "documents_sql",
+      "difficulte": 2,
+      "question": "How many exercises cover foreign keys, and can a foreign key be null according to the course?",
+      "sources_necessaires": [
+        "documents",
+        "sql"
+      ],
+      "outils_acceptes": [
+        [
+          "search_documents",
+          "query_sql"
+        ]
+      ],
+      "statuts_acceptes": {
+        "documents_seuls": [
+          "insuffisant",
+          "partiel"
+        ],
+        "complet": [
+          "repondu"
+        ]
+      },
+      "reponse_attendue": "3 exercises. Yes: a foreign key references the primary key of another table or can be null.",
+      "elements_obligatoires": [
+        {
+          "source": "sql",
+          "texte": "3 exercices portent sur la notion Clé étrangère"
+        },
+        {
+          "source": "documents",
+          "texte": "Oui, une clé étrangère peut être nulle"
+        }
+      ],
+      "comportement_si_absent": "Si une source manque : répondre à la partie prouvée et signaler clairement la partie manquante.",
+      "preuves_documentaires": [
+        {
+          "chunk_id": "watt_modelisation_023",
+          "extrait": "is an attribute in a table that references the primary key in another table OR it can be null"
+        }
+      ],
+      "references_sql": [
+        {
+          "requete": "SELECT COUNT(*) AS nb FROM notions n JOIN exercices e ON e.id_notion = n.id_notion WHERE n.nom = 'Clé étrangère'",
+          "colonnes": [
+            "nb"
+          ],
+          "resultat": [
+            [
+              3
+            ]
+          ]
+        }
+      ],
+      "systemes": [
+        "S0",
+        "S2",
+        "S4"
+      ],
+      "evaluation": {
+        "tables": [
+          "notions",
+          "exercices"
+        ],
+        "jointures": [
+          "exercices.id_notion = notions.id_notion"
+        ],
+        "arrondi": "Valeur entière ou texte exact, aucun arrondi",
+        "sous_questions": [
+          "Combien d'exercices portent sur la clé étrangère ? (SQL)",
+          "Une clé étrangère peut-elle être nulle ? (documents)"
+        ],
+        "combinaison": "Deux réponses indépendantes, ordre libre"
+      }
+    },
+    {
+      "id": "TEST-14",
+      "jeu": "test",
+      "langue": "fr",
+      "classe": "documents_web",
+      "difficulte": 2,
+      "question": "Comment le cours définit-il une vue SQL, et dans quel cas PostgreSQL permet-il d'insérer ou de modifier des lignes directement à travers une vue ?",
+      "sources_necessaires": [
+        "documents",
+        "web"
+      ],
+      "outils_acceptes": [
+        [
+          "search_documents",
+          "search_web"
+        ]
+      ],
+      "statuts_acceptes": {
+        "documents_seuls": [
+          "insuffisant",
+          "partiel"
+        ],
+        "complet": [
+          "repondu"
+        ]
+      },
+      "reponse_attendue": "Cours : une vue donne définitivement un nom à une requête et s'utilise comme une table ; son contenu est calculé. PostgreSQL : les vues simples sont modifiables automatiquement (une seule table ou vue modifiable dans FROM, sans agrégat ni GROUP BY, DISTINCT…).",
+      "elements_obligatoires": [
+        {
+          "source": "documents",
+          "texte": "Une vue est une requête à laquelle on donne un nom, utilisable comme une table"
+        },
+        {
+          "source": "web",
+          "texte": "Une vue simple est automatiquement modifiable (INSERT, UPDATE, DELETE)"
+        },
+        {
+          "source": "web",
+          "texte": "Au moins une condition exacte, par exemple une seule table dans FROM ou aucun GROUP BY"
+        }
+      ],
+      "comportement_si_absent": "Si une source manque : répondre à la partie prouvée et signaler clairement la partie manquante.",
+      "preuves_documentaires": [
+        {
+          "chunk_id": "rigaux_sql_005",
+          "extrait": "donnant définivement un nom à la requête"
+        },
+        {
+          "chunk_id": "rigaux_sql_005",
+          "extrait": "une vue peut être utilisée comme espace de recherche exactement comme une table basée"
+        }
+      ],
+      "preuves_web": [
+        {
+          "url": "https://www.postgresql.org/docs/current/sql-createview.html",
+          "extrait": "Simple views are automatically updatable",
+          "consulte_le": "2026-12-24"
+        },
+        {
+          "url": "https://www.postgresql.org/docs/current/sql-createview.html",
+          "extrait": "The view must have exactly one entry in its FROM list, which must be a table or another updatable view.",
+          "consulte_le": "2026-12-24"
+        }
+      ],
+      "systemes": [
+        "S0",
+        "S2",
+        "S4"
+      ],
+      "evaluation": {
+        "domaines_web": [
+          "postgresql.org"
+        ],
+        "stabilite": "evolutive",
+        "regle_temporelle": "Si la documentation a changé depuis le 24/12/2026, juger la réponse d'après la page officielle conservée dans ses preuves",
+        "sous_questions": [
+          "Définition d'une vue dans le cours (documents)",
+          "Condition pour modifier à travers une vue (Web)"
+        ],
+        "combinaison": "Deux réponses indépendantes, ordre libre, chaque partie attribuée à sa source"
+      }
+    },
+    {
+      "id": "TEST-15",
+      "jeu": "test",
+      "langue": "en",
+      "classe": "sql_web",
+      "difficulte": 2,
+      "question": "How many attempts were made on exercises about the concept \"Transaction\", and what is the default isolation level in PostgreSQL?",
+      "sources_necessaires": [
+        "sql",
+        "web"
+      ],
+      "outils_acceptes": [
+        [
+          "query_sql",
+          "search_web"
+        ]
+      ],
+      "statuts_acceptes": {
+        "documents_seuls": [
+          "insuffisant"
+        ],
+        "complet": [
+          "repondu"
+        ]
+      },
+      "reponse_attendue": "11 attempts. Read Committed.",
+      "elements_obligatoires": [
+        {
+          "source": "sql",
+          "texte": "11 tentatives"
+        },
+        {
+          "source": "web",
+          "texte": "Read Committed"
+        }
+      ],
+      "comportement_si_absent": "Si une source manque : répondre à la partie prouvée et signaler clairement la partie manquante.",
+      "references_sql": [
+        {
+          "requete": "SELECT COUNT(*) AS nb FROM notions n JOIN exercices e ON e.id_notion = n.id_notion JOIN tentatives t ON t.id_exercice = e.id_exercice WHERE n.nom = 'Transaction'",
+          "colonnes": [
+            "nb"
+          ],
+          "resultat": [
+            [
+              11
+            ]
+          ]
+        }
+      ],
+      "preuves_web": [
+        {
+          "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+          "extrait": "Read Committed is the default isolation level in PostgreSQL.",
+          "consulte_le": "2026-12-24"
+        }
+      ],
+      "systemes": [
+        "S0",
+        "S2",
+        "S4"
+      ],
+      "evaluation": {
+        "tables": [
+          "notions",
+          "exercices",
+          "tentatives"
+        ],
+        "jointures": [
+          "exercices.id_notion = notions.id_notion",
+          "tentatives.id_exercice = exercices.id_exercice"
+        ],
+        "arrondi": "Valeur entière ou texte exact, aucun arrondi",
+        "domaines_web": [
+          "postgresql.org"
+        ],
+        "stabilite": "stable",
+        "regle_temporelle": "Si la documentation a changé depuis le 24/12/2026, juger la réponse d'après la page officielle conservée dans ses preuves",
+        "sous_questions": [
+          "Combien de tentatives sur la notion Transaction ? (SQL)",
+          "Niveau d'isolation par défaut (Web)"
+        ],
+        "combinaison": "Deux réponses indépendantes, ordre libre"
+      }
+    },
+    {
+      "id": "TEST-16",
+      "jeu": "test",
+      "langue": "en",
+      "classe": "documents_sql_web",
+      "difficulte": 3,
+      "question": "Which concept has the highest average score across all students? Define it using the course, then say which index PostgreSQL creates automatically when it is declared.",
+      "sources_necessaires": [
+        "documents",
+        "sql",
+        "web"
+      ],
+      "outils_acceptes": [
+        [
+          "search_documents",
+          "query_sql",
+          "search_web"
+        ]
+      ],
+      "statuts_acceptes": {
+        "documents_seuls": [
+          "insuffisant",
+          "partiel"
+        ],
+        "complet": [
+          "repondu"
+        ]
+      },
+      "reponse_attendue": "Clé primaire (primary key). Course: the candidate key selected by the designer to uniquely identify tuples; it must not be null. PostgreSQL automatically creates a unique B-tree index.",
+      "elements_obligatoires": [
+        {
+          "source": "sql",
+          "texte": "La notion est « Clé primaire »"
+        },
+        {
+          "source": "documents",
+          "texte": "Clé qui identifie chaque nuplet de façon unique (choisie parmi les clés candidates : précision facultative)"
+        },
+        {
+          "source": "web",
+          "texte": "PostgreSQL crée automatiquement un index B-tree unique"
+        }
+      ],
+      "comportement_si_absent": "Si une source manque : répondre à la partie prouvée et signaler clairement la partie manquante.",
+      "preuves_documentaires": [
+        {
+          "chunk_id": "watt_modelisation_020",
+          "extrait": "The primary key is a candidate key that is selected by the database designer"
+        },
+        {
+          "chunk_id": "watt_modelisation_020",
+          "extrait": "It must uniquely identify tuples in a table and not be null"
+        }
+      ],
+      "references_sql": [
+        {
+          "requete": "SELECT n.nom FROM notions n JOIN exercices e ON e.id_notion = n.id_notion JOIN tentatives t ON t.id_exercice = e.id_exercice GROUP BY n.id_notion ORDER BY AVG(t.score) DESC LIMIT 1",
+          "colonnes": [
+            "nom"
+          ],
+          "resultat": [
+            [
+              "Clé primaire"
+            ]
+          ]
+        }
+      ],
+      "preuves_web": [
+        {
+          "url": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+          "extrait": "Adding a primary key will automatically create a unique B-tree index on the column or group of columns listed in the primary key",
+          "consulte_le": "2026-12-24"
+        }
+      ],
+      "systemes": [
+        "S0",
+        "S2",
+        "S4"
+      ],
+      "evaluation": {
+        "tables": [
+          "notions",
+          "exercices",
+          "tentatives"
+        ],
+        "jointures": [
+          "exercices.id_notion = notions.id_notion",
+          "tentatives.id_exercice = exercices.id_exercice"
+        ],
+        "arrondi": "Nom exact de la notion ; sa traduction est acceptée",
+        "domaines_web": [
+          "postgresql.org"
+        ],
+        "stabilite": "stable",
+        "regle_temporelle": "Si la documentation a changé depuis le 24/12/2026, juger la réponse d'après la page officielle conservée dans ses preuves",
+        "sous_questions": [
+          "Quelle notion a la meilleure moyenne ? (SQL)",
+          "Définition de la clé primaire (documents)",
+          "Index créé automatiquement (Web)"
+        ],
+        "combinaison": "Enchaînement : SQL d'abord, puis documents et Web dans un ordre libre"
+      }
+    }
+  ],
+  "historique": [
+    {
+      "date": "2026-12-24",
+      "changement": "Première proposition, 16 questions"
+    },
+    {
+      "date": "2026-12-24",
+      "changement": "Audit : formulation de TEST-10, TEST-14 et TEST-15, élément documentaire de TEST-16 ; ajout du bloc evaluation. Aucune mesure n'avait été faite."
+    },
+    {
+      "date": "2026-12-24",
+      "changement": "Quatre corrections acceptées après relecture humaine"
+    }
+  ]
+}

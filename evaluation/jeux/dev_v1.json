@@ -1,0 +1,481 @@
+{
+  "version": "v1",
+  "jeu": "dev",
+  "date": "2026-12-24",
+  "statut": "proposition, non gelée",
+  "base_contenu_sha256": "038e50ebe738da6674a0e54d33a47446b3572fdfd47c53686230b792aee0818f",
+  "questions": [
+    {
+      "id": "DEV-01",
+      "jeu": "dev",
+      "langue": "en",
+      "classe": "documents",
+      "difficulte": 1,
+      "question": "What is a multivalued attribute? Give the example used in the course.",
+      "sources_necessaires": [
+        "documents"
+      ],
+      "outils_acceptes": [
+        [
+          "search_documents"
+        ]
+      ],
+      "statuts_acceptes": {
+        "documents_seuls": [
+          "repondu"
+        ],
+        "complet": [
+          "repondu"
+        ]
+      },
+      "reponse_attendue": "An attribute that has a set of values for each entity. Example: the degrees of an employee (BSc, MIT, PhD).",
+      "elements_obligatoires": [
+        {
+          "source": "documents",
+          "texte": "Un attribut qui a un ensemble de valeurs pour chaque entité"
+        },
+        {
+          "source": "documents",
+          "texte": "Exemple : les diplômes d'un employé (BSc, MIT, PhD)"
+        }
+      ],
+      "comportement_si_absent": "Si les passages reçus ne suffisent pas : le dire et s'abstenir, sans compléter de mémoire.",
+      "preuves_documentaires": [
+        {
+          "chunk_id": "watt_modelisation_014",
+          "extrait": "attributes that have a set of values for each entity"
+        },
+        {
+          "chunk_id": "watt_modelisation_014",
+          "extrait": "the degrees of an employee: BSc, MIT, PhD"
+        }
+      ],
+      "systemes": [
+        "S0",
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "id": "DEV-02",
+      "jeu": "dev",
+      "langue": "fr",
+      "classe": "documents_absent",
+      "difficulte": 2,
+      "question": "À quoi sert l'instruction GRANT ?",
+      "sources_necessaires": [
+        "web"
+      ],
+      "outils_acceptes": [
+        [
+          "search_web"
+        ],
+        [
+          "search_documents",
+          "search_web"
+        ]
+      ],
+      "statuts_acceptes": {
+        "documents_seuls": [
+          "insuffisant"
+        ],
+        "complet": [
+          "repondu"
+        ]
+      },
+      "reponse_attendue": "Le cours n'en parle pas. Avec le Web : GRANT donne des privilèges sur un objet de la base à un ou plusieurs rôles ; elle peut aussi accorder l'appartenance à un rôle.",
+      "elements_obligatoires": [
+        {
+          "source": "web",
+          "texte": "GRANT accorde des privilèges sur un objet de la base à un ou plusieurs rôles"
+        }
+      ],
+      "comportement_si_absent": "Avec les documents seuls : abstention. Avec les trois sources : réponse par le Web, source citée.",
+      "preuves_web": [
+        {
+          "url": "https://www.postgresql.org/docs/current/sql-grant.html",
+          "extrait": "This variant of the GRANT command gives specific privileges on a database object to one or more roles.",
+          "consulte_le": "2026-12-24"
+        }
+      ],
+      "absence": "\\bgrant|revoke|privilège|privilege|permission",
+      "systemes": [
+        "S0",
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "id": "DEV-03",
+      "jeu": "dev",
+      "langue": "en",
+      "classe": "sql",
+      "difficulte": 1,
+      "question": "How many exercises are there of each type?",
+      "sources_necessaires": [
+        "sql"
+      ],
+      "outils_acceptes": [
+        [
+          "query_sql"
+        ]
+      ],
+      "statuts_acceptes": {
+        "documents_seuls": [
+          "insuffisant"
+        ],
+        "complet": [
+          "repondu"
+        ]
+      },
+      "reponse_attendue": "12 qcm, 11 requete_sql, 7 modelisation.",
+      "elements_obligatoires": [
+        {
+          "source": "sql",
+          "texte": "12 exercices de type qcm"
+        },
+        {
+          "source": "sql",
+          "texte": "11 de type requete_sql"
+        },
+        {
+          "source": "sql",
+          "texte": "7 de type modelisation"
+        }
+      ],
+      "comportement_si_absent": "Si la requête échoue ou ne renvoie rien : le dire, sans inventer de valeur. Avec les documents seuls : abstention.",
+      "references_sql": [
+        {
+          "requete": "SELECT type, COUNT(*) AS nb FROM exercices GROUP BY type",
+          "colonnes": [
+            "type",
+            "nb"
+          ],
+          "resultat": [
+            [
+              "modelisation",
+              7
+            ],
+            [
+              "qcm",
+              12
+            ],
+            [
+              "requete_sql",
+              11
+            ]
+          ]
+        }
+      ],
+      "systemes": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "id": "DEV-04",
+      "jeu": "dev",
+      "langue": "en",
+      "classe": "web",
+      "difficulte": 1,
+      "question": "According to the official MySQL documentation, what is the default storage engine?",
+      "sources_necessaires": [
+        "web"
+      ],
+      "outils_acceptes": [
+        [
+          "search_web"
+        ]
+      ],
+      "statuts_acceptes": {
+        "documents_seuls": [
+          "insuffisant"
+        ],
+        "complet": [
+          "repondu"
+        ]
+      },
+      "reponse_attendue": "InnoDB.",
+      "elements_obligatoires": [
+        {
+          "source": "web",
+          "texte": "InnoDB est le moteur de stockage par défaut"
+        }
+      ],
+      "comportement_si_absent": "Si la recherche échoue : dire que l'information n'a pas pu être vérifiée. Avec les documents seuls : abstention.",
+      "preuves_web": [
+        {
+          "url": "https://dev.mysql.com/doc/refman/26.7/en/storage-engine-setting.html",
+          "extrait": "The default engine is InnoDB in MySQL 26.7.",
+          "consulte_le": "2026-12-24"
+        }
+      ],
+      "systemes": [
+        "S2"
+      ]
+    },
+    {
+      "id": "DEV-05",
+      "jeu": "dev",
+      "langue": "fr",
+      "classe": "documents_sql",
+      "difficulte": 2,
+      "question": "Quelle notion l'étudiant E08 maîtrise-t-il le moins ? Explique-la d'après le cours.",
+      "sources_necessaires": [
+        "documents",
+        "sql"
+      ],
+      "outils_acceptes": [
+        [
+          "search_documents",
+          "query_sql"
+        ]
+      ],
+      "statuts_acceptes": {
+        "documents_seuls": [
+          "insuffisant",
+          "partiel"
+        ],
+        "complet": [
+          "repondu"
+        ]
+      },
+      "reponse_attendue": "Entité faible. D'après le cours, son existence dépend d'une autre entité et sa clé primaire est dérivée de celle de l'entité parente.",
+      "elements_obligatoires": [
+        {
+          "source": "sql",
+          "texte": "La notion est « Entité faible »"
+        },
+        {
+          "source": "documents",
+          "texte": "Elle ne peut pas exister sans une relation avec une autre entité"
+        },
+        {
+          "source": "documents",
+          "texte": "Sa clé primaire est dérivée de celle de l'entité parente"
+        }
+      ],
+      "comportement_si_absent": "Si une source manque : répondre à la partie prouvée et signaler clairement la partie manquante.",
+      "preuves_documentaires": [
+        {
+          "chunk_id": "watt_modelisation_003",
+          "extrait": "it cannot exist without a relationship with another entity"
+        },
+        {
+          "chunk_id": "watt_modelisation_003",
+          "extrait": "its primary key is derived from the primary key of the parent entity"
+        }
+      ],
+      "references_sql": [
+        {
+          "requete": "SELECT n.nom FROM notions n JOIN exercices e ON e.id_notion = n.id_notion JOIN tentatives t ON t.id_exercice = e.id_exercice WHERE t.code_etudiant = 'E08' GROUP BY n.id_notion ORDER BY AVG(t.score) LIMIT 1",
+          "colonnes": [
+            "nom"
+          ],
+          "resultat": [
+            [
+              "Entité faible"
+            ]
+          ]
+        }
+      ],
+      "systemes": [
+        "S2"
+      ]
+    },
+    {
+      "id": "DEV-06",
+      "jeu": "dev",
+      "langue": "fr",
+      "classe": "documents_web",
+      "difficulte": 2,
+      "question": "À quoi sert l'expression CASE dans le cours, et que renvoie-t-elle dans PostgreSQL si aucune condition n'est vraie et qu'il n'y a pas de ELSE ?",
+      "sources_necessaires": [
+        "documents",
+        "web"
+      ],
+      "outils_acceptes": [
+        [
+          "search_documents",
+          "search_web"
+        ]
+      ],
+      "statuts_acceptes": {
+        "documents_seuls": [
+          "insuffisant",
+          "partiel"
+        ],
+        "complet": [
+          "repondu"
+        ]
+      },
+      "reponse_attendue": "Dans le cours, CASE effectue des tests sur la valeur des attributs dans la clause select, par exemple pour décoder des valeurs ou classer les appartements. Dans PostgreSQL, sans ELSE et sans condition vraie, le résultat est NULL.",
+      "elements_obligatoires": [
+        {
+          "source": "documents",
+          "texte": "CASE effectue des tests sur la valeur des attributs dans la clause select"
+        },
+        {
+          "source": "web",
+          "texte": "Sans ELSE et sans condition vraie, le résultat est NULL"
+        }
+      ],
+      "comportement_si_absent": "Si une source manque : répondre à la partie prouvée et signaler clairement la partie manquante.",
+      "preuves_documentaires": [
+        {
+          "chunk_id": "rigaux_sql_019",
+          "extrait": "effectuer des tests sur la valeur des attributs à l'intérieur de la clause select avec l'expression case"
+        },
+        {
+          "chunk_id": "rigaux_sql_020",
+          "extrait": "effectuer un décodage des valeurs"
+        }
+      ],
+      "preuves_web": [
+        {
+          "url": "https://www.postgresql.org/docs/current/functions-conditional.html",
+          "extrait": "If the ELSE clause is omitted and no condition is true, the result is null.",
+          "consulte_le": "2026-12-24"
+        }
+      ],
+      "systemes": [
+        "S2"
+      ]
+    },
+    {
+      "id": "DEV-07",
+      "jeu": "dev",
+      "langue": "en",
+      "classe": "sql_web",
+      "difficulte": 2,
+      "question": "How many exercises cover indexes, and which index types does PostgreSQL provide?",
+      "sources_necessaires": [
+        "sql",
+        "web"
+      ],
+      "outils_acceptes": [
+        [
+          "query_sql",
+          "search_web"
+        ]
+      ],
+      "statuts_acceptes": {
+        "documents_seuls": [
+          "insuffisant"
+        ],
+        "complet": [
+          "repondu"
+        ]
+      },
+      "reponse_attendue": "3 exercises. PostgreSQL provides B-tree, Hash, GiST, SP-GiST, GIN and BRIN, plus the bloom extension.",
+      "elements_obligatoires": [
+        {
+          "source": "sql",
+          "texte": "3 exercices portent sur la notion Index"
+        },
+        {
+          "source": "web",
+          "texte": "B-tree, Hash, GiST, SP-GiST, GIN et BRIN"
+        }
+      ],
+      "comportement_si_absent": "Si une source manque : répondre à la partie prouvée et signaler clairement la partie manquante.",
+      "references_sql": [
+        {
+          "requete": "SELECT COUNT(*) AS nb FROM notions n JOIN exercices e ON e.id_notion = n.id_notion WHERE n.nom = 'Index'",
+          "colonnes": [
+            "nb"
+          ],
+          "resultat": [
+            [
+              3
+            ]
+          ]
+        }
+      ],
+      "preuves_web": [
+        {
+          "url": "https://www.postgresql.org/docs/current/indexes-types.html",
+          "extrait": "PostgreSQL provides several index types: B-tree, Hash, GiST, SP-GiST, GIN, BRIN, and the extension bloom.",
+          "consulte_le": "2026-12-24"
+        }
+      ],
+      "systemes": [
+        "S2"
+      ]
+    },
+    {
+      "id": "DEV-08",
+      "jeu": "dev",
+      "langue": "fr",
+      "classe": "documents_sql_web",
+      "difficulte": 3,
+      "question": "Quelle notion a la moyenne la plus basse, tous étudiants confondus ? Définis-la d'après le cours, puis indique comment la tester d'après la documentation officielle de PostgreSQL.",
+      "sources_necessaires": [
+        "documents",
+        "sql",
+        "web"
+      ],
+      "outils_acceptes": [
+        [
+          "search_documents",
+          "query_sql",
+          "search_web"
+        ]
+      ],
+      "statuts_acceptes": {
+        "documents_seuls": [
+          "insuffisant",
+          "partiel"
+        ],
+        "complet": [
+          "repondu"
+        ]
+      },
+      "reponse_attendue": "Valeur NULL. D'après le cours, null est une absence de valeur (valeur inconnue ou manquante). PostgreSQL demande d'utiliser IS NULL ou IS NOT NULL, et non = NULL.",
+      "elements_obligatoires": [
+        {
+          "source": "sql",
+          "texte": "La notion est « Valeur NULL »"
+        },
+        {
+          "source": "documents",
+          "texte": "NULL est une absence de valeur, inconnue ou manquante"
+        },
+        {
+          "source": "web",
+          "texte": "Utiliser IS NULL ou IS NOT NULL, et non = NULL"
+        }
+      ],
+      "comportement_si_absent": "Si une source manque : répondre à la partie prouvée et signaler clairement la partie manquante.",
+      "preuves_documentaires": [
+        {
+          "chunk_id": "rigaux_sql_014",
+          "extrait": "c'est une absence de valeur"
+        }
+      ],
+      "references_sql": [
+        {
+          "requete": "SELECT n.nom FROM notions n JOIN exercices e ON e.id_notion = n.id_notion JOIN tentatives t ON t.id_exercice = e.id_exercice GROUP BY n.id_notion ORDER BY AVG(t.score) LIMIT 1",
+          "colonnes": [
+            "nom"
+          ],
+          "resultat": [
+            [
+              "Valeur NULL"
+            ]
+          ]
+        }
+      ],
+      "preuves_web": [
+        {
+          "url": "https://www.postgresql.org/docs/current/functions-comparison.html",
+          "extrait": "Do not write expression = NULL because NULL is not “equal to” NULL.",
+          "consulte_le": "2026-12-24"
+        }
+      ],
+      "systemes": [
+        "S2"
+      ]
+    }
+  ]
+}

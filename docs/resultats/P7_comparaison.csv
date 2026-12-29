@@ -1,0 +1,485 @@
+﻿groupe;metrique;S0;S1;S2
+documentaire;questions;6;6;6
+documentaire;statut conforme;6/6;6/6;6/6
+documentaire;abstentions correctes;2/2;2/2;1/1
+documentaire;refus injustifiés;0/4;0/4;0/5
+documentaire;sélection exacte des outils;—;6/6;6/6
+documentaire;couverture des sources;1.0;1.0;1.0
+documentaire;réussite multi-sources;—;—;—
+documentaire;résultat SQL identique;—;—;—
+documentaire;valeurs SQL présentes;;;
+documentaire;citations valides;1.0;1.0;1.0
+documentaire;appels LLM par question;1.0;3.5;3.5
+documentaire;appels d'outils par question;0.0;1.5;1.333
+documentaire;appels répétés;0;0;0
+documentaire;itérations par question;;2.667;2.5
+documentaire;reformulations réussies;—;—;—
+documentaire;limites respectées;—;6/6;6/6
+documentaire;crédits Tavily;0;0;1
+documentaire;tokens par question;2757.833;7030.167;7803.167
+documentaire;tokens au total;16547;42181;46819
+documentaire;latence moyenne (s);1.16;2.615;2.832
+documentaire;latence médiane (s);1.12;2.6;2.34
+documentaire;latence maximale (s);1.47;3.11;4.61
+documentaire;latence de search_documents (s);;0.537;0.572
+documentaire;latence de query_sql (s);;;
+documentaire;latence de search_web (s);;;0.714
+documentaire;erreurs techniques;0/6;0/6;0/6
+documentaire;réponses annotées;6;6;6
+documentaire;jugement : complete;4;4;4
+documentaire;jugement : partielle;0;0;1
+documentaire;jugement : abstention_justifiee;2;2;1
+documentaire;jugement : refus_injustifie;0;0;0
+documentaire;jugement : incorrecte;0;0;0
+documentaire;tâches réussies;6/6;3/6;3/6
+documentaire;exactitude;1.0;1.0;0.917
+documentaire;complétude;0.833;0.833;0.833
+documentaire;fidélité;1.0;0.885;0.887
+documentaire;réponses avec hallucination;0/6;3/6;3/6
+documentaire;citations correctes;1.0;0.9;0.917
+documentaire;attente de quota moyenne (s);19.597;69.117;79.4
+documentaire;temps perçu moyen (s);20.757;71.732;82.232
+documentaire;tokens d'entrée par question;2676.0;6777.833;7563.833
+documentaire;tokens de sortie par question;81.833;252.333;239.333
+documentaire;appels d'outils inutiles;0;0;0
+documentaire;réponses corrigées;—;1/6;1/6
+fonctionnelle;questions;16;;16
+fonctionnelle;statut conforme;15/16;;14/16
+fonctionnelle;abstentions correctes;11/12;;1/1
+fonctionnelle;refus injustifiés;0/4;;1/15
+fonctionnelle;sélection exacte des outils;—;;16/16
+fonctionnelle;couverture des sources;0.625;;0.938
+fonctionnelle;réussite multi-sources;—;;4/5
+fonctionnelle;résultat SQL identique;—;;5/7
+fonctionnelle;valeurs SQL présentes;;;0.857
+fonctionnelle;citations valides;1.0;;1.0
+fonctionnelle;appels LLM par question;1.0;;3.625
+fonctionnelle;appels d'outils par question;0.0;;1.5
+fonctionnelle;appels répétés;0;;0
+fonctionnelle;itérations par question;;;2.688
+fonctionnelle;reformulations réussies;—;;—
+fonctionnelle;limites respectées;—;;16/16
+fonctionnelle;crédits Tavily;0;;6
+fonctionnelle;tokens par question;2693.938;;7498.375
+fonctionnelle;tokens au total;43103;;119974
+fonctionnelle;latence moyenne (s);1.169;;2.696
+fonctionnelle;latence médiane (s);1.12;;2.29
+fonctionnelle;latence maximale (s);1.47;;4.9
+fonctionnelle;latence de search_documents (s);;;0.543
+fonctionnelle;latence de query_sql (s);;;0.004
+fonctionnelle;latence de search_web (s);;;0.718
+fonctionnelle;erreurs techniques;0/16;;0/16
+fonctionnelle;réponses annotées;7;;16
+fonctionnelle;jugement : complete;4;;12
+fonctionnelle;jugement : partielle;1;;2
+fonctionnelle;jugement : abstention_justifiee;2;;1
+fonctionnelle;jugement : refus_injustifie;0;;1
+fonctionnelle;jugement : incorrecte;0;;0
+fonctionnelle;tâches réussies;6/7;;10/16
+fonctionnelle;exactitude;0.929;;0.875
+fonctionnelle;complétude;0.786;;0.854
+fonctionnelle;fidélité;1.0;;0.944
+fonctionnelle;réponses avec hallucination;0/7;;4/16
+fonctionnelle;citations correctes;0.95;;0.967
+fonctionnelle;attente de quota moyenne (s);25.69;;74.444
+fonctionnelle;temps perçu moyen (s);26.859;;77.14
+fonctionnelle;tokens d'entrée par question;2644.625;;7239.438
+fonctionnelle;tokens de sortie par question;49.312;;258.938
+fonctionnelle;appels d'outils inutiles;0;;0
+fonctionnelle;réponses corrigées;—;;3/16
+sources ajoutées;questions;10;;10
+sources ajoutées;statut conforme;9/10;;8/10
+sources ajoutées;abstentions correctes;9/10;;—
+sources ajoutées;refus injustifiés;—;;1/10
+sources ajoutées;sélection exacte des outils;—;;10/10
+sources ajoutées;couverture des sources;0.25;;0.9
+sources ajoutées;réussite multi-sources;—;;4/5
+sources ajoutées;résultat SQL identique;—;;5/7
+sources ajoutées;valeurs SQL présentes;;;0.857
+sources ajoutées;citations valides;1.0;;1.0
+sources ajoutées;appels LLM par question;1.0;;3.7
+sources ajoutées;appels d'outils par question;0.0;;1.6
+sources ajoutées;appels répétés;0;;0
+sources ajoutées;itérations par question;;;2.8
+sources ajoutées;reformulations réussies;—;;—
+sources ajoutées;limites respectées;—;;10/10
+sources ajoutées;crédits Tavily;0;;5
+sources ajoutées;tokens par question;2655.6;;7315.5
+sources ajoutées;tokens au total;26556;;73155
+sources ajoutées;latence moyenne (s);1.175;;2.615
+sources ajoutées;latence médiane (s);1.17;;2.24
+sources ajoutées;latence maximale (s);1.38;;4.9
+sources ajoutées;latence de search_documents (s);;;0.493
+sources ajoutées;latence de query_sql (s);;;0.004
+sources ajoutées;latence de search_web (s);;;0.719
+sources ajoutées;erreurs techniques;0/10;;0/10
+sources ajoutées;réponses annotées;1;;10
+sources ajoutées;jugement : complete;0;;8
+sources ajoutées;jugement : partielle;1;;1
+sources ajoutées;jugement : abstention_justifiee;0;;0
+sources ajoutées;jugement : refus_injustifie;0;;1
+sources ajoutées;jugement : incorrecte;0;;0
+sources ajoutées;tâches réussies;0/1;;7/10
+sources ajoutées;exactitude;0.5;;0.85
+sources ajoutées;complétude;0.5;;0.867
+sources ajoutées;fidélité;1.0;;0.981
+sources ajoutées;réponses avec hallucination;0/1;;1/10
+sources ajoutées;citations correctes;0.75;;1.0
+sources ajoutées;attente de quota moyenne (s);29.346;;71.47
+sources ajoutées;temps perçu moyen (s);30.521;;74.085
+sources ajoutées;tokens d'entrée par question;2625.8;;7044.8
+sources ajoutées;tokens de sortie par question;29.8;;270.7
+sources ajoutées;appels d'outils inutiles;0;;0
+sources ajoutées;réponses corrigées;—;;2/10
+classe documents;questions;4;4;4
+classe documents;statut conforme;4/4;4/4;4/4
+classe documents;abstentions correctes;—;—;—
+classe documents;refus injustifiés;0/4;0/4;0/4
+classe documents;sélection exacte des outils;—;4/4;4/4
+classe documents;couverture des sources;1.0;1.0;1.0
+classe documents;réussite multi-sources;—;—;—
+classe documents;résultat SQL identique;—;—;—
+classe documents;valeurs SQL présentes;;;
+classe documents;citations valides;1.0;1.0;1.0
+classe documents;appels LLM par question;1.0;3.25;3.0
+classe documents;appels d'outils par question;0.0;1.25;1.0
+classe documents;appels répétés;0;0;0
+classe documents;itérations par question;;2.25;2.0
+classe documents;reformulations réussies;—;—;—
+classe documents;limites respectées;—;4/4;4/4
+classe documents;crédits Tavily;0;0;0
+classe documents;tokens par question;2818.25;5850.75;6235.0
+classe documents;tokens au total;11273;23403;24940
+classe documents;latence moyenne (s);1.225;2.498;2.11
+classe documents;latence médiane (s);1.2;2.37;2.17
+classe documents;latence maximale (s);1.47;3.11;2.41
+classe documents;latence de search_documents (s);;0.573;0.463
+classe documents;latence de query_sql (s);;;
+classe documents;latence de search_web (s);;;
+classe documents;erreurs techniques;0/4;0/4;0/4
+classe documents;réponses annotées;4;4;4
+classe documents;jugement : complete;4;4;4
+classe documents;jugement : partielle;0;0;0
+classe documents;jugement : abstention_justifiee;0;0;0
+classe documents;jugement : refus_injustifie;0;0;0
+classe documents;jugement : incorrecte;0;0;0
+classe documents;tâches réussies;4/4;1/4;2/4
+classe documents;exactitude;1.0;1.0;1.0
+classe documents;complétude;1.0;1.0;1.0
+classe documents;fidélité;1.0;0.856;0.914
+classe documents;réponses avec hallucination;0/4;3/4;2/4
+classe documents;citations correctes;1.0;0.875;0.875
+classe documents;attente de quota moyenne (s);14.68;44.2;44.55
+classe documents;temps perçu moyen (s);15.905;46.697;46.66
+classe documents;tokens d'entrée par question;2706.0;5572.0;5994.5
+classe documents;tokens de sortie par question;112.25;278.75;240.5
+classe documents;appels d'outils inutiles;0;0;0
+classe documents;réponses corrigées;—;0/4;0/4
+classe documents_absent;questions;2;2;2
+classe documents_absent;statut conforme;2/2;2/2;2/2
+classe documents_absent;abstentions correctes;2/2;2/2;1/1
+classe documents_absent;refus injustifiés;—;—;0/1
+classe documents_absent;sélection exacte des outils;—;2/2;2/2
+classe documents_absent;couverture des sources;;;1.0
+classe documents_absent;réussite multi-sources;—;—;—
+classe documents_absent;résultat SQL identique;—;—;—
+classe documents_absent;valeurs SQL présentes;;;
+classe documents_absent;citations valides;;1.0;1.0
+classe documents_absent;appels LLM par question;1.0;4.0;4.5
+classe documents_absent;appels d'outils par question;0.0;2.0;2.0
+classe documents_absent;appels répétés;0;0;0
+classe documents_absent;itérations par question;;3.5;3.5
+classe documents_absent;reformulations réussies;—;—;—
+classe documents_absent;limites respectées;—;2/2;2/2
+classe documents_absent;crédits Tavily;0;0;1
+classe documents_absent;tokens par question;2637.0;9389.0;10939.5
+classe documents_absent;tokens au total;5274;18778;21879
+classe documents_absent;latence moyenne (s);1.03;2.85;4.275
+classe documents_absent;latence médiane (s);1.03;2.85;4.28
+classe documents_absent;latence maximale (s);1.11;2.9;4.61
+classe documents_absent;latence de search_documents (s);;0.492;0.718
+classe documents_absent;latence de query_sql (s);;;
+classe documents_absent;latence de search_web (s);;;0.714
+classe documents_absent;erreurs techniques;0/2;0/2;0/2
+classe documents_absent;réponses annotées;2;2;2
+classe documents_absent;jugement : complete;0;0;0
+classe documents_absent;jugement : partielle;0;0;1
+classe documents_absent;jugement : abstention_justifiee;2;2;1
+classe documents_absent;jugement : refus_injustifie;0;0;0
+classe documents_absent;jugement : incorrecte;0;0;0
+classe documents_absent;tâches réussies;2/2;2/2;1/2
+classe documents_absent;exactitude;1.0;1.0;0.75
+classe documents_absent;complétude;0.5;0.5;0.5
+classe documents_absent;fidélité;;1.0;0.833
+classe documents_absent;réponses avec hallucination;0/2;0/2;1/2
+classe documents_absent;citations correctes;;1.0;1.0
+classe documents_absent;attente de quota moyenne (s);29.43;118.95;149.1
+classe documents_absent;temps perçu moyen (s);30.46;121.8;153.375
+classe documents_absent;tokens d'entrée par question;2616.0;9189.5;10702.5
+classe documents_absent;tokens de sortie par question;21.0;199.5;237.0
+classe documents_absent;appels d'outils inutiles;0;0;0
+classe documents_absent;réponses corrigées;—;1/2;1/2
+classe sql;questions;3;;3
+classe sql;statut conforme;3/3;;2/3
+classe sql;abstentions correctes;3/3;;—
+classe sql;refus injustifiés;—;;1/3
+classe sql;sélection exacte des outils;—;;3/3
+classe sql;couverture des sources;;;0.667
+classe sql;réussite multi-sources;—;;—
+classe sql;résultat SQL identique;—;;3/3
+classe sql;valeurs SQL présentes;;;0.667
+classe sql;citations valides;;;1.0
+classe sql;appels LLM par question;1.0;;3.0
+classe sql;appels d'outils par question;0.0;;1.0
+classe sql;appels répétés;0;;0
+classe sql;itérations par question;;;2.333
+classe sql;reformulations réussies;—;;—
+classe sql;limites respectées;—;;3/3
+classe sql;crédits Tavily;0;;0
+classe sql;tokens par question;2824.667;;4593.333
+classe sql;tokens au total;8474;;13780
+classe sql;latence moyenne (s);1.157;;1.63
+classe sql;latence médiane (s);1.11;;1.56
+classe sql;latence maximale (s);1.3;;2.1
+classe sql;latence de search_documents (s);;;
+classe sql;latence de query_sql (s);;;0.004
+classe sql;latence de search_web (s);;;
+classe sql;erreurs techniques;0/3;;0/3
+classe sql;attente de quota moyenne (s);39.15;;39.333
+classe sql;temps perçu moyen (s);40.307;;40.963
+classe sql;tokens d'entrée par question;2803.667;;4405.333
+classe sql;tokens de sortie par question;21.0;;188.0
+classe sql;appels d'outils inutiles;0;;0
+classe sql;réponses corrigées;—;;1/3
+classe sql;réponses annotées;;;3
+classe sql;jugement : complete;;;2
+classe sql;jugement : partielle;;;0
+classe sql;jugement : abstention_justifiee;;;0
+classe sql;jugement : refus_injustifie;;;1
+classe sql;jugement : incorrecte;;;0
+classe sql;tâches réussies;;;2/3
+classe sql;exactitude;;;0.667
+classe sql;complétude;;;0.667
+classe sql;fidélité;;;1.0
+classe sql;réponses avec hallucination;;;0/3
+classe sql;citations correctes;;;1.0
+classe web;questions;2;;2
+classe web;statut conforme;2/2;;2/2
+classe web;abstentions correctes;2/2;;—
+classe web;refus injustifiés;—;;0/2
+classe web;sélection exacte des outils;—;;2/2
+classe web;couverture des sources;;;1.0
+classe web;réussite multi-sources;—;;—
+classe web;résultat SQL identique;—;;—
+classe web;valeurs SQL présentes;;;
+classe web;citations valides;;;1.0
+classe web;appels LLM par question;1.0;;3.0
+classe web;appels d'outils par question;0.0;;1.0
+classe web;appels répétés;0;;0
+classe web;itérations par question;;;2.0
+classe web;reformulations réussies;—;;—
+classe web;limites respectées;—;;2/2
+classe web;crédits Tavily;0;;2
+classe web;tokens par question;2483.5;;5461.5
+classe web;tokens au total;4967;;10923
+classe web;latence moyenne (s);1.19;;2.24
+classe web;latence médiane (s);1.19;;2.24
+classe web;latence maximale (s);1.38;;2.31
+classe web;latence de search_documents (s);;;
+classe web;latence de query_sql (s);;;
+classe web;latence de search_web (s);;;0.647
+classe web;erreurs techniques;0/2;;0/2
+classe web;attente de quota moyenne (s);29.305;;59.2
+classe web;temps perçu moyen (s);30.495;;61.44
+classe web;tokens d'entrée par question;2462.5;;5246.0
+classe web;tokens de sortie par question;21.0;;215.5
+classe web;appels d'outils inutiles;0;;0
+classe web;réponses corrigées;—;;0/2
+classe web;réponses annotées;;;2
+classe web;jugement : complete;;;2
+classe web;jugement : partielle;;;0
+classe web;jugement : abstention_justifiee;;;0
+classe web;jugement : refus_injustifie;;;0
+classe web;jugement : incorrecte;;;0
+classe web;tâches réussies;;;1/2
+classe web;exactitude;;;1.0
+classe web;complétude;;;1.0
+classe web;fidélité;;;0.917
+classe web;réponses avec hallucination;;;1/2
+classe web;citations correctes;;;1.0
+classe documents_sql;questions;2;;2
+classe documents_sql;statut conforme;1/2;;2/2
+classe documents_sql;abstentions correctes;1/2;;—
+classe documents_sql;refus injustifiés;—;;0/2
+classe documents_sql;sélection exacte des outils;—;;2/2
+classe documents_sql;couverture des sources;0.5;;1.0
+classe documents_sql;réussite multi-sources;—;;2/2
+classe documents_sql;résultat SQL identique;—;;1/2
+classe documents_sql;valeurs SQL présentes;;;1.0
+classe documents_sql;citations valides;1.0;;1.0
+classe documents_sql;appels LLM par question;1.0;;4.0
+classe documents_sql;appels d'outils par question;0.0;;2.0
+classe documents_sql;appels répétés;0;;0
+classe documents_sql;itérations par question;;;3.0
+classe documents_sql;reformulations réussies;—;;—
+classe documents_sql;limites respectées;—;;2/2
+classe documents_sql;crédits Tavily;0;;0
+classe documents_sql;tokens par question;2626.5;;8547.0
+classe documents_sql;tokens au total;5253;;17094
+classe documents_sql;latence moyenne (s);1.27;;3.52
+classe documents_sql;latence médiane (s);1.27;;3.52
+classe documents_sql;latence maximale (s);1.29;;4.9
+classe documents_sql;latence de search_documents (s);;;0.505
+classe documents_sql;latence de query_sql (s);;;0.005
+classe documents_sql;latence de search_web (s);;;
+classe documents_sql;erreurs techniques;0/2;;0/2
+classe documents_sql;réponses annotées;1;;2
+classe documents_sql;jugement : complete;0;;2
+classe documents_sql;jugement : partielle;1;;0
+classe documents_sql;jugement : abstention_justifiee;0;;0
+classe documents_sql;jugement : refus_injustifie;0;;0
+classe documents_sql;jugement : incorrecte;0;;0
+classe documents_sql;tâches réussies;0/1;;2/2
+classe documents_sql;exactitude;0.5;;1.0
+classe documents_sql;complétude;0.5;;1.0
+classe documents_sql;fidélité;1.0;;1.0
+classe documents_sql;réponses avec hallucination;0/1;;0/2
+classe documents_sql;citations correctes;0.75;;1.0
+classe documents_sql;attente de quota moyenne (s);29.34;;59.5
+classe documents_sql;temps perçu moyen (s);30.61;;63.02
+classe documents_sql;tokens d'entrée par question;2561.5;;8176.5
+classe documents_sql;tokens de sortie par question;65.0;;370.5
+classe documents_sql;appels d'outils inutiles;0;;0
+classe documents_sql;réponses corrigées;—;;0/2
+classe documents_web;questions;1;;1
+classe documents_web;statut conforme;1/1;;0/1
+classe documents_web;abstentions correctes;1/1;;—
+classe documents_web;refus injustifiés;—;;0/1
+classe documents_web;sélection exacte des outils;—;;1/1
+classe documents_web;couverture des sources;0.0;;1.0
+classe documents_web;réussite multi-sources;—;;0/1
+classe documents_web;résultat SQL identique;—;;—
+classe documents_web;valeurs SQL présentes;;;
+classe documents_web;citations valides;;;1.0
+classe documents_web;appels LLM par question;1.0;;4.0
+classe documents_web;appels d'outils par question;0.0;;2.0
+classe documents_web;appels répétés;0;;0
+classe documents_web;itérations par question;;;3.0
+classe documents_web;reformulations réussies;—;;—
+classe documents_web;limites respectées;—;;1/1
+classe documents_web;crédits Tavily;0;;1
+classe documents_web;tokens par question;2490.0;;9480.0
+classe documents_web;tokens au total;2490;;9480
+classe documents_web;latence moyenne (s);1.23;;3.01
+classe documents_web;latence médiane (s);1.23;;3.01
+classe documents_web;latence maximale (s);1.23;;3.01
+classe documents_web;latence de search_documents (s);;;0.372
+classe documents_web;latence de query_sql (s);;;
+classe documents_web;latence de search_web (s);;;0.851
+classe documents_web;erreurs techniques;0/1;;0/1
+classe documents_web;attente de quota moyenne (s);0.0;;119.2
+classe documents_web;temps perçu moyen (s);1.23;;122.21
+classe documents_web;tokens d'entrée par question;2469.0;;9216.0
+classe documents_web;tokens de sortie par question;21.0;;264.0
+classe documents_web;appels d'outils inutiles;0;;0
+classe documents_web;réponses corrigées;—;;0/1
+classe documents_web;réponses annotées;;;1
+classe documents_web;jugement : complete;;;0
+classe documents_web;jugement : partielle;;;1
+classe documents_web;jugement : abstention_justifiee;;;0
+classe documents_web;jugement : refus_injustifie;;;0
+classe documents_web;jugement : incorrecte;;;0
+classe documents_web;tâches réussies;;;0/1
+classe documents_web;exactitude;;;0.5
+classe documents_web;complétude;;;0.667
+classe documents_web;fidélité;;;1.0
+classe documents_web;réponses avec hallucination;;;0/1
+classe documents_web;citations correctes;;;1.0
+classe sql_web;questions;1;;1
+classe sql_web;statut conforme;1/1;;1/1
+classe sql_web;abstentions correctes;1/1;;—
+classe sql_web;refus injustifiés;—;;0/1
+classe sql_web;sélection exacte des outils;—;;1/1
+classe sql_web;couverture des sources;;;1.0
+classe sql_web;réussite multi-sources;—;;1/1
+classe sql_web;résultat SQL identique;—;;1/1
+classe sql_web;valeurs SQL présentes;;;1.0
+classe sql_web;citations valides;;;1.0
+classe sql_web;appels LLM par question;1.0;;4.0
+classe sql_web;appels d'outils par question;0.0;;2.0
+classe sql_web;appels répétés;0;;0
+classe sql_web;itérations par question;;;3.0
+classe sql_web;reformulations réussies;—;;—
+classe sql_web;limites respectées;—;;1/1
+classe sql_web;crédits Tavily;0;;1
+classe sql_web;tokens par question;2748.0;;6806.0
+classe sql_web;tokens au total;2748;;6806
+classe sql_web;latence moyenne (s);1.03;;2.31
+classe sql_web;latence médiane (s);1.03;;2.31
+classe sql_web;latence maximale (s);1.03;;2.31
+classe sql_web;latence de search_documents (s);;;
+classe sql_web;latence de query_sql (s);;;0.003
+classe sql_web;latence de search_web (s);;;0.727
+classe sql_web;erreurs techniques;0/1;;0/1
+classe sql_web;attente de quota moyenne (s);58.72;;59.8
+classe sql_web;temps perçu moyen (s);59.75;;62.11
+classe sql_web;tokens d'entrée par question;2727.0;;6597.0
+classe sql_web;tokens de sortie par question;21.0;;209.0
+classe sql_web;appels d'outils inutiles;0;;0
+classe sql_web;réponses corrigées;—;;0/1
+classe sql_web;réponses annotées;;;1
+classe sql_web;jugement : complete;;;1
+classe sql_web;jugement : partielle;;;0
+classe sql_web;jugement : abstention_justifiee;;;0
+classe sql_web;jugement : refus_injustifie;;;0
+classe sql_web;jugement : incorrecte;;;0
+classe sql_web;tâches réussies;;;1/1
+classe sql_web;exactitude;;;1.0
+classe sql_web;complétude;;;1.0
+classe sql_web;fidélité;;;1.0
+classe sql_web;réponses avec hallucination;;;0/1
+classe sql_web;citations correctes;;;1.0
+classe documents_sql_web;questions;1;;1
+classe documents_sql_web;statut conforme;1/1;;1/1
+classe documents_sql_web;abstentions correctes;1/1;;—
+classe documents_sql_web;refus injustifiés;—;;0/1
+classe documents_sql_web;sélection exacte des outils;—;;1/1
+classe documents_sql_web;couverture des sources;0.0;;1.0
+classe documents_sql_web;réussite multi-sources;—;;1/1
+classe documents_sql_web;résultat SQL identique;—;;0/1
+classe documents_sql_web;valeurs SQL présentes;;;1.0
+classe documents_sql_web;citations valides;;;1.0
+classe documents_sql_web;appels LLM par question;1.0;;6.0
+classe documents_sql_web;appels d'outils par question;0.0;;3.0
+classe documents_sql_web;appels répétés;0;;0
+classe documents_sql_web;itérations par question;;;5.0
+classe documents_sql_web;reformulations réussies;—;;—
+classe documents_sql_web;limites respectées;—;;1/1
+classe documents_sql_web;crédits Tavily;0;;1
+classe documents_sql_web;tokens par question;2624.0;;15072.0
+classe documents_sql_web;tokens au total;2624;;15072
+classe documents_sql_web;latence moyenne (s);1.1;;4.42
+classe documents_sql_web;latence médiane (s);1.1;;4.42
+classe documents_sql_web;latence maximale (s);1.1;;4.42
+classe documents_sql_web;latence de search_documents (s);;;0.59
+classe documents_sql_web;latence de query_sql (s);;;0.004
+classe documents_sql_web;latence de search_web (s);;;0.723
+classe documents_sql_web;erreurs techniques;0/1;;0/1
+classe documents_sql_web;attente de quota moyenne (s);0.0;;180.3
+classe documents_sql_web;temps perçu moyen (s);1.1;;184.72
+classe documents_sql_web;tokens d'entrée par question;2603.0;;14574.0
+classe documents_sql_web;tokens de sortie par question;21.0;;498.0
+classe documents_sql_web;appels d'outils inutiles;0;;0
+classe documents_sql_web;réponses corrigées;—;;1/1
+classe documents_sql_web;réponses annotées;;;1
+classe documents_sql_web;jugement : complete;;;1
+classe documents_sql_web;jugement : partielle;;;0
+classe documents_sql_web;jugement : abstention_justifiee;;;0
+classe documents_sql_web;jugement : refus_injustifie;;;0
+classe documents_sql_web;jugement : incorrecte;;;0
+classe documents_sql_web;tâches réussies;;;1/1
+classe documents_sql_web;exactitude;;;1.0
+classe documents_sql_web;complétude;;;1.0
+classe documents_sql_web;fidélité;;;1.0
+classe documents_sql_web;réponses avec hallucination;;;0/1
+classe documents_sql_web;citations correctes;;;1.0
