@@ -14,10 +14,10 @@ Référence : *Cahier des charges Mini-projet Agentic IA*, Dr Ing. Rihab Laajili
 
 | | Satisfaites | Partielles | En attente |
 |---|---:|---:|---:|
-| Exigences obligatoires (27) | 22 | 4 | 1 |
+| Exigences obligatoires (27) | 24 | 3 | 0 |
 | Bonus (3) | 2 | 0 | 1 non prévu |
 
-L'agent, les trois outils et leurs garde-fous sont faits. La comparaison mesurée avec le RAG classique (P7) est validée. **Il manque le dépôt public et la version finale du rapport.**
+L'agent, les trois outils et leurs garde-fous sont faits. La comparaison mesurée avec le RAG classique (P7) est validée. Le dépôt est public depuis le 29 décembre 2026. **Il reste la relecture finale du rapport.**
 
 ## 2. Exigences obligatoires
 
@@ -69,9 +69,9 @@ L'agent, les trois outils et leurs garde-fous sont faits. La comparaison mesuré
 
 | N° | Exigence | Phase | Réalisation | État | Ce qui manque |
 |---|---|---|---|---|---|
-| O25 | Dépôt GitHub public : code, installation, exécution, dépendances | P9 | Contenu préparé et testé sur un clone local | En attente | Accord, création et publication |
-| O26 | Base SQL, scripts de création et d'alimentation | P2 | `sql/` | **Partielle** | Publication avec le dépôt |
-| O27 | Rapport : problématique, schéma et justification, agents et outils, tests fonctionnels, comparaison, bonus, conclusion | P9 | Word et PDF prêts, 25 pages de contenu ; la section 1.3 relie chaque exigence à sa réponse | **Partielle** | Page de garde à compléter, relecture, format à confirmer |
+| O25 | Dépôt GitHub public : code, installation, exécution, dépendances | P9 | [Dépôt public](https://github.com/khouloudlassoued-sys/DB-Learning-Agentic-RAG), licence MIT. Premier commit `5c449c9`, relu depuis un clone neuf : 173 fichiers, aucun secret trouvé | Satisfaite | |
+| O26 | Base SQL, scripts de création et d'alimentation | P2 | `sql/` : `schema.sql`, `creer_base.py`, `suivi_apprentissage.sqlite`, publiés | Satisfaite | |
+| O27 | Rapport : problématique, schéma et justification, agents et outils, tests fonctionnels, comparaison, bonus, conclusion | P9 | Word et PDF prêts, 25 pages de contenu ; la section 1.3 relie chaque exigence à sa réponse | **Partielle** | Relecture finale, format à confirmer |
 
 Le cahier des charges ne mentionne ni soutenance, ni format ou longueur du rapport, ni date limite : ces points sont à demander à l'enseignante.
 
@@ -94,6 +94,6 @@ Elles ne sont pas demandées et ne compensent aucune exigence manquante : mode s
 | Exigence | Action | Coût |
 |---|---|---|
 | O9, O17 | Un essai ciblé sur une notion absente de la base SQL. Il est facultatif | Environ 5 000 tokens, avec accord |
-| O26, O27 | Publier le dépôt après accord, puis relire et exporter le rapport | 0 |
+| O27 | Relire le rapport et confirmer le format demandé | 0 |
 
-> **À retenir** — L'obligatoire dépend maintenant de la relecture du rapport et de la publication. Les bonus viennent après.
+> **À retenir** — Le dépôt est publié. Il reste la relecture du rapport ; O9 et O17 gardent une limite connue : aucun essai réel avec un résultat vide.

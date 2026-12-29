@@ -70,14 +70,26 @@ Dans la suite, `python` désigne le Python de `.venv`.
 
 ### Données du cours
 
-Les passages et l'index ne sont pas dans le dépôt. Ils sont dans `rag_runtime.zip`, transmis à l'enseignante par un lien privé.
+Les dossiers `data/` et `results/` sont absents du dépôt, par choix. Git les ignore. `data/` contient les passages du cours et leur index, `results/` contient les journaux d'exécution et le texte brut de pages Web.
+
+| Élément | Dans le dépôt | Comment l'obtenir |
+|---|---|---|
+| Base SQLite | Oui, `sql/suivi_apprentissage.sqlite` | `python sql/creer_base.py` la contrôle, ou la recrée si le fichier manque |
+| Passages du cours et index | Non | `rag_runtime.zip`, transmis à l'enseignante par un lien privé |
+| Les deux livres (PDF) | Non | Sites officiels : [Rigaux](https://rigaux.github.io/sql/), [Watt et Eng](https://opentextbc.ca/dbdesign01/) |
+| Modèle bge-m3 | Non | Téléchargé au premier lancement |
+| Résumés des résultats | Oui, `docs/resultats/` | Rien à faire |
+
+**Avec `rag_runtime.zip`**, placer le fichier à la racine du projet, puis lancer ces commandes. La première crée `data/` et `results/`, la seconde contrôle les empreintes.
 
 ```bash
 python scripts/rag_existant.py installer --zip rag_runtime.zip
 python scripts/rag_existant.py verifier
 ```
 
-**Sans ce fichier, le projet démarre quand même** : la base SQL, la recherche Web, la simulation et les tests fonctionnent, et l'interface signale que le cours est absent.
+**Sans ce fichier, le projet démarre quand même** : la base SQL, la recherche Web, la simulation et les tests fonctionnent, et l'interface signale que le cours est absent. S0 et S1, qui utilisent seulement le cours, ne fonctionnent alors qu'en simulation. Les quelques tests qui ont besoin de ces données sont ignorés.
+
+**Reconstruire l'index depuis les livres** est possible avec les notebooks du [premier projet](https://github.com/khouloudlassoued-sys/DB-Learning-RAG-Assistant#6-prepare-the-local-resources), de NB00 à NB07. Il faut ensuite copier le dossier `data/rag/` obtenu, sans remplacer `src/rag/`. Ce parcours n'a pas été testé du début à la fin. NB07 appelle l'API Groq. Les fichiers reconstruits peuvent avoir d'autres empreintes, et `verifier` signale alors des erreurs. Seul `rag_runtime.zip` donne exactement l'index utilisé pour les résultats ci-dessous.
 
 ### Clés API
 
@@ -95,7 +107,7 @@ Copier `.env.example` sous le nom `.env`, puis y coller une clé [Groq](https://
 | `python -m pytest -q` | Tous les tests | Aucune |
 | `python sql/creer_base.py` | Crée ou contrôle la base SQL | Aucune |
 
-L'interface s'ouvre à l'adresse <http://localhost:8501>. Ctrl+C l'arrête.
+L'interface s'ouvre à l'adresse <http://localhost:8501>. Ctrl+C l'arrête. Au tout premier lancement sur un ordinateur, Streamlit peut demander une adresse e-mail dans le terminal : la laisser vide et appuyer sur Entrée.
 
 La barre latérale permet de choisir l'architecture. S2 est sélectionnée au départ, et chaque architecture garde sa propre conversation.
 
